@@ -18,6 +18,8 @@ import {
 } from "lucide-react";
 
 import heroImage from "@/assets/hero-party.jpg";
+import { BookingSection } from "@/components/BookingSection";
+
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -46,10 +48,12 @@ export const Route = createFileRoute("/")({
 
 const navLinks = [
   { label: "Services", href: "#services" },
+  { label: "Check Dates", href: "#booking" },
   { label: "About", href: "#about" },
   { label: "Reviews", href: "#reviews" },
   { label: "Contact", href: "#contact" },
 ];
+
 
 const services = [
   {
@@ -211,10 +215,11 @@ function Index() {
                 (203) 359-3922
               </a>
               <a
-                href="#services"
+                href="#booking"
+
                 className="inline-flex items-center justify-center rounded-full border border-border bg-background px-6 py-3 text-base font-medium text-foreground transition-colors hover:bg-muted"
               >
-                View Rentals
+                Check Event Date
               </a>
             </div>
             <div className="mt-8 flex flex-wrap items-center gap-6 text-sm text-foreground/70">
@@ -322,7 +327,11 @@ function Index() {
         </div>
       </section>
 
+      {/* Availability & rental request */}
+      <BookingSection />
+
       {/* Reviews */}
+
       <section id="reviews" className="py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
