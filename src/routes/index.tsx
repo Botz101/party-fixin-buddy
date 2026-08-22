@@ -46,10 +46,12 @@ export const Route = createFileRoute("/")({
 
 const navLinks = [
   { label: "Services", href: "#services" },
+  { label: "Check Dates", href: "#booking" },
   { label: "About", href: "#about" },
   { label: "Reviews", href: "#reviews" },
   { label: "Contact", href: "#contact" },
 ];
+
 
 const services = [
   {
