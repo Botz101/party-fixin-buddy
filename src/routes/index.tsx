@@ -59,7 +59,7 @@ const services = [
       "Elegant frame and pole tents in a range of sizes to keep your guests comfortable rain or shine.",
   },
   {
-    icon: Chair,
+    icon: Armchair,
     title: "Chairs",
     description:
       "Folding chairs, Chiavari chairs, and padded seating options to match any event style.",
