@@ -96,11 +96,6 @@ const reviews = [
     author: "Google Reviewer",
     rating: 5,
   },
-  {
-    text: "This business is very unprofessional, they lack great customer service.",
-    author: "Google Reviewer",
-    rating: 2,
-  },
 ];
 
 function Index() {
