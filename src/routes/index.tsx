@@ -215,7 +215,8 @@ function Index() {
                 (203) 359-3922
               </a>
               <a
-                href="#services"
+                href="#booking"
+
                 className="inline-flex items-center justify-center rounded-full border border-border bg-background px-6 py-3 text-base font-medium text-foreground transition-colors hover:bg-muted"
               >
                 Check Event Date
