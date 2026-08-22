@@ -18,6 +18,8 @@ import {
 } from "lucide-react";
 
 import heroImage from "@/assets/hero-party.jpg";
+import { BookingSection } from "@/components/BookingSection";
+
 
 export const Route = createFileRoute("/")({
   head: () => ({
