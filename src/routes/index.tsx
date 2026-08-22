@@ -6,7 +6,7 @@ import {
   Clock,
   Star,
   Tent,
-  Chair,
+  Armchair,
   Table2,
   UtensilsCrossed,
   Music,
