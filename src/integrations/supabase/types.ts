@@ -14,7 +14,69 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      rental_requests: {
+        Row: {
+          created_at: string
+          customer_name: string
+          delivery_at: string
+          email: string
+          event_address: string | null
+          id: string
+          items: string
+          notes: string | null
+          phone: string
+          pickup_at: string
+          status: string
+        }
+        Insert: {
+          created_at?: string
+          customer_name: string
+          delivery_at: string
+          email: string
+          event_address?: string | null
+          id?: string
+          items: string
+          notes?: string | null
+          phone: string
+          pickup_at: string
+          status?: string
+        }
+        Update: {
+          created_at?: string
+          customer_name?: string
+          delivery_at?: string
+          email?: string
+          event_address?: string | null
+          id?: string
+          items?: string
+          notes?: string | null
+          phone?: string
+          pickup_at?: string
+          status?: string
+        }
+        Relationships: []
+      }
+      unavailable_dates: {
+        Row: {
+          blocked_date: string
+          created_at: string
+          id: string
+          reason: string | null
+        }
+        Insert: {
+          blocked_date: string
+          created_at?: string
+          id?: string
+          reason?: string | null
+        }
+        Update: {
+          blocked_date?: string
+          created_at?: string
+          id?: string
+          reason?: string | null
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
