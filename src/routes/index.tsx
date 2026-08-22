@@ -335,11 +335,11 @@ function Index() {
             </p>
           </div>
 
-          <div className="mt-14 grid gap-6 md:grid-cols-2">
+          <div className="mt-14 grid justify-items-center gap-6">
             {reviews.map((review, index) => (
               <div
                 key={index}
-                className="rounded-2xl border border-border bg-card p-6 shadow-sm"
+                className="w-full max-w-2xl rounded-2xl border border-border bg-card p-6 shadow-sm"
               >
                 <div className="flex gap-1">
                   {[1, 2, 3, 4, 5].map((star) => (
