@@ -5,6 +5,7 @@ import {
   MapPin,
   Clock,
   Star,
+  Tent,
   Armchair,
   Table2,
   UtensilsCrossed,
