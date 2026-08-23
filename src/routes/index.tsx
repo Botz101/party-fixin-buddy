@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 
 import heroImage from "@/assets/hero-party.jpg";
+import logoAsset from "@/assets/peters-party-logo.png.asset.json";
 import { BookingSection } from "@/components/BookingSection";
 
 
@@ -110,13 +111,12 @@ function Index() {
       {/* Navigation */}
       <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur-sm">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-          <a href="#" className="flex items-center gap-2">
-            <div className="flex h-9 w-9 items-center justify-center rounded-full bg-primary text-primary-foreground">
-              <Tent className="h-5 w-5" />
-            </div>
-            <span className="text-lg font-semibold tracking-tight text-navy">
-              Peter's Party Fixins
-            </span>
+          <a href="#" className="flex items-center">
+            <img
+              src={logoAsset.url}
+              alt="Peter's Party Fixins"
+              className="h-14 w-auto"
+            />
           </a>
 
           <nav className="hidden items-center gap-8 md:flex">
