@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 
 import heroImage from "@/assets/hero-party.jpg";
-import logoAsset from "@/assets/peters-party-logo.png.asset.json";
+import logoAsset from "@/assets/peters-party-logo-v2.png.asset.json";
 import { BookingSection } from "@/components/BookingSection";
 import { navLinks, services, reviews } from "@/lib/home-content";
 
@@ -183,7 +183,7 @@ function Index() {
             <img
               src={logoAsset.url}
               alt="Peter's Party Fixins"
-              className="mx-auto mb-8 h-32 w-auto sm:h-40"
+              className="mx-auto mb-8 h-48 w-auto sm:h-56 lg:h-64"
             />
             <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">
               Everything You Need for the Perfect Party
