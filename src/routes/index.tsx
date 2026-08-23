@@ -5,7 +5,6 @@ import {
   MapPin,
   Clock,
   Star,
-  Tent,
   Armchair,
   Table2,
   UtensilsCrossed,
@@ -18,6 +17,7 @@ import {
 } from "lucide-react";
 
 import heroImage from "@/assets/hero-party.jpg";
+import logoAsset from "@/assets/peters-party-logo.png.asset.json";
 import { BookingSection } from "@/components/BookingSection";
 
 
