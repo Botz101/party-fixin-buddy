@@ -20,6 +20,7 @@ import {
 import heroImage from "@/assets/hero-party.jpg";
 import logoAsset from "@/assets/peters-party-logo.png.asset.json";
 import { BookingSection } from "@/components/BookingSection";
+import { navLinks, services, reviews } from "@/lib/home-content";
 
 
 export const Route = createFileRoute("/")({
