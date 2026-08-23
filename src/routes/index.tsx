@@ -180,6 +180,11 @@ function Index() {
       <section id="services" className="py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
+            <img
+              src={logoAsset.url}
+              alt="Peter's Party Fixins"
+              className="mx-auto mb-8 h-32 w-auto sm:h-40"
+            />
             <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">
               Everything You Need for the Perfect Party
             </h2>
