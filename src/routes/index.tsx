@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 
 import heroImage from "@/assets/hero-party.jpg";
-import logoAsset from "@/assets/peters-party-logo-v2.png.asset.json";
+import logoTransparent from "@/assets/peters-party-logo-transparent.png";
 import { BookingSection } from "@/components/BookingSection";
 import { navLinks, services, reviews } from "@/lib/home-content";
 
@@ -181,7 +181,7 @@ function Index() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <img
-              src={logoAsset.url}
+              src={logoTransparent}
               alt="Peter's Party Fixins"
               className="mx-auto mb-8 h-48 w-auto sm:h-56 lg:h-64"
             />
