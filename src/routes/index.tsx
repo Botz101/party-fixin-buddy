@@ -198,7 +198,7 @@ function Index() {
               <Star className="h-4 w-4 fill-gold text-gold" />
               <span>4.3 rating on Google Reviews</span>
             </div>
-            <h1 className="text-4xl font-bold uppercase leading-tight tracking-tight text-navy sm:text-5xl lg:text-6xl">
+            <h1 className="text-4xl font-bold leading-tight tracking-tight text-navy sm:text-5xl lg:text-6xl">
               Celebrations Done Beautifully in Stamford, CT
             </h1>
             <p className="mt-6 text-lg text-foreground/80 sm:text-xl">
@@ -240,7 +240,7 @@ function Index() {
       <section id="services" className="py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-3xl font-bold uppercase tracking-tight text-navy sm:text-4xl">
+            <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">
               Everything You Need for the Perfect Party
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">
@@ -273,7 +273,7 @@ function Index() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid items-center gap-12 lg:grid-cols-2">
             <div>
-              <h2 className="text-3xl font-bold uppercase tracking-tight text-navy sm:text-4xl">
+              <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">
                 Local Rentals, Personal Service
               </h2>
               <p className="mt-6 text-lg text-foreground/80">
@@ -335,7 +335,7 @@ function Index() {
       <section id="reviews" className="py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-3xl font-bold uppercase tracking-tight text-navy sm:text-4xl">
+            <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">
               What Customers Are Saying
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">
@@ -403,7 +403,7 @@ function Index() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-2">
             <div>
-              <h2 className="text-3xl font-bold uppercase tracking-tight text-navy sm:text-4xl">
+              <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">
                 Visit or Call Us
               </h2>
               <p className="mt-4 text-lg text-foreground/80">

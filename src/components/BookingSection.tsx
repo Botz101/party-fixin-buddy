@@ -152,7 +152,7 @@ export function BookingSection() {
     <section id="booking" className="border-t border-border py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl font-bold uppercase tracking-tight text-navy sm:text-4xl">
+          <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">
             Check Your Event Date
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
@@ -163,7 +163,7 @@ export function BookingSection() {
 
         <div className="mt-14 grid gap-8 lg:grid-cols-[1fr_1.4fr]">
           <aside className="rounded-2xl border border-border bg-muted/40 p-6">
-            <h3 className="flex items-center gap-2 text-xl font-semibold uppercase text-navy">
+            <h3 className="flex items-center gap-2 text-xl font-semibold text-navy">
               <CalendarCheck className="h-5 w-5 text-primary" />
               Dates Already Booked
             </h3>
@@ -202,7 +202,7 @@ export function BookingSection() {
             {submitted ? (
               <div className="flex flex-col items-center py-10 text-center">
                 <CheckCircle2 className="h-12 w-12 text-primary" />
-                <h3 className="mt-4 text-2xl font-semibold uppercase text-navy">
+                <h3 className="mt-4 text-2xl font-semibold text-navy">
                   Request Received
                 </h3>
                 <p className="mt-3 max-w-md text-muted-foreground">
