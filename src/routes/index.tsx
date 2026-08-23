@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 
 import heroImage from "@/assets/hero-party.jpg";
-import logoAsset from "@/assets/peters-party-logo.png.asset.json";
+import logoAsset from "@/assets/peters-party-logo-v2.png.asset.json";
 import { BookingSection } from "@/components/BookingSection";
 import { navLinks, services, reviews } from "@/lib/home-content";
 
