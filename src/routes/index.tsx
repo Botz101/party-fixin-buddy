@@ -198,15 +198,25 @@ function Index() {
             {services.map((service) => (
               <div
                 key={service.title}
-                className="group rounded-2xl border border-border bg-card p-6 shadow-sm transition-shadow hover:shadow-md"
+                className="group overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-shadow hover:shadow-md"
               >
-                <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-secondary text-secondary-foreground transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
-                  <service.icon className="h-6 w-6" />
+                <img
+                  src={service.image}
+                  alt={service.title}
+                  width={800}
+                  height={600}
+                  loading="lazy"
+                  className="h-48 w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="p-6">
+                  <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-secondary text-secondary-foreground transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+                    <service.icon className="h-6 w-6" />
+                  </div>
+                  <h3 className="text-lg font-semibold text-card-foreground">
+                    {service.title}
+                  </h3>
+                  <p className="mt-2 text-muted-foreground">{service.description}</p>
                 </div>
-                <h3 className="text-lg font-semibold text-card-foreground">
-                  {service.title}
-                </h3>
-                <p className="mt-2 text-muted-foreground">{service.description}</p>
               </div>
             ))}
           </div>
