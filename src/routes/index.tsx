@@ -6,14 +6,9 @@ import {
   Clock,
   Star,
   Tent,
-  Armchair,
-  Table2,
-  UtensilsCrossed,
-  Music,
   Menu,
   X,
   CalendarCheck,
-  Truck,
   ShieldCheck,
 } from "lucide-react";
 
