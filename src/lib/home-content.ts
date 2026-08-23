@@ -7,6 +7,13 @@ import {
   Truck,
 } from "lucide-react";
 
+import imgTents from "@/assets/svc-tents.jpg";
+import imgChairs from "@/assets/svc-chairs.jpg";
+import imgTables from "@/assets/svc-tables.jpg";
+import imgTableware from "@/assets/svc-tableware.jpg";
+import imgDanceFloor from "@/assets/svc-dancefloor.jpg";
+import imgDelivery from "@/assets/svc-delivery.jpg";
+
 export const navLinks = [
   { label: "Services", href: "#services" },
   { label: "Check Dates", href: "#booking" },
@@ -17,36 +24,42 @@ export const navLinks = [
 
 export const services = [
   {
+    image: imgTents,
     icon: Tent,
     title: "Tents & Canopies",
     description:
       "Elegant frame and pole tents in a range of sizes to keep your guests comfortable rain or shine.",
   },
   {
+    image: imgChairs,
     icon: Armchair,
     title: "Chairs",
     description:
       "Folding chairs, Chiavari chairs, and padded seating options to match any event style.",
   },
   {
+    image: imgTables,
     icon: Table2,
     title: "Tables & Linens",
     description:
       "Round, rectangular, and cocktail tables with crisp linens in classic and festive colors.",
   },
   {
+    image: imgTableware,
     icon: UtensilsCrossed,
     title: "Tableware",
     description:
       "Plates, flatware, glassware, and serving pieces so every place setting looks polished.",
   },
   {
+    image: imgDanceFloor,
     icon: Music,
     title: "Dance Floors",
     description:
       "Portable dance floors and staging to create a dedicated space for toasts and dancing.",
   },
   {
+    image: imgDelivery,
     icon: Truck,
     title: "Delivery & Setup",
     description:
