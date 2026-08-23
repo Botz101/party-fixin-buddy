@@ -52,12 +52,11 @@ function Index() {
       {/* Navigation */}
       <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur-sm">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-          <a href="#" className="flex items-center">
-            <img
-              src={logoAsset.url}
-              alt="Peter's Party Fixins"
-              className="h-14 w-auto"
-            />
+          <a href="#" className="flex items-center gap-2 text-navy">
+            <Tent className="h-7 w-7 text-primary" />
+            <span className="hidden text-lg font-bold tracking-tight sm:inline">
+              Peter's Party Fixins
+            </span>
           </a>
 
           <nav className="hidden items-center gap-8 md:flex">
@@ -181,6 +180,11 @@ function Index() {
       <section id="services" className="py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
+            <img
+              src={logoAsset.url}
+              alt="Peter's Party Fixins"
+              className="mx-auto mb-8 h-32 w-auto sm:h-40"
+            />
             <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">
               Everything You Need for the Perfect Party
             </h2>
