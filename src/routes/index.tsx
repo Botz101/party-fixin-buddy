@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 
 import heroImage from "@/assets/hero-party.jpg";
+import aboutBg from "@/assets/about-bg.jpg";
 import logoTransparent from "@/assets/peters-party-logo-transparent.png";
 import { BookingSection } from "@/components/BookingSection";
 import { navLinks, services, reviews } from "@/lib/home-content";
@@ -224,8 +225,20 @@ function Index() {
       </section>
 
       {/* About */}
-      <section id="about" className="border-y border-border bg-muted/50 py-20 lg:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section id="about" className="relative overflow-hidden border-y border-border py-20 lg:py-28">
+        <div className="absolute inset-0">
+          <img
+            src={aboutBg}
+            alt="Rental team setting up tents and chairs in a Connecticut backyard"
+            className="h-full w-full object-cover"
+            width={1536}
+            height={1024}
+            loading="lazy"
+          />
+          <div className="absolute inset-0 bg-background/85" />
+        </div>
+
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid items-center gap-12 lg:grid-cols-2">
             <div>
               <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">
@@ -251,7 +264,7 @@ function Index() {
                 ))}
               </ul>
             </div>
-            <div className="rounded-2xl border border-border bg-card p-8 shadow-sm">
+            <div className="rounded-2xl border border-border bg-card/90 p-8 shadow-sm backdrop-blur-sm">
               <div className="flex items-center gap-4">
                 <div className="flex h-14 w-14 items-center justify-center rounded-full bg-primary text-primary-foreground">
                   <CalendarCheck className="h-7 w-7" />
