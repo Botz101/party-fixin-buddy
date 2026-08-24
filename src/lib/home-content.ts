@@ -16,6 +16,7 @@ import imgDelivery from "@/assets/svc-delivery.jpg";
 
 export const navLinks = [
   { label: "Services", href: "#services" },
+  { label: "Gallery", href: "/gallery" },
   { label: "Check Dates", href: "#booking" },
   { label: "About", href: "#about" },
   { label: "Reviews", href: "#reviews" },
