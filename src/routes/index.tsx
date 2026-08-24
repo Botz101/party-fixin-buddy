@@ -368,8 +368,20 @@ function Index() {
       </section>
 
       {/* Contact / Location */}
-      <section id="contact" className="border-t border-border bg-muted/50 py-20 lg:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section id="contact" className="relative overflow-hidden border-t border-border py-20 lg:py-28">
+        <div className="absolute inset-0">
+          <img
+            src={contactBg}
+            alt="Party rental storefront with chairs, tables, and equipment ready for delivery"
+            className="h-full w-full object-cover"
+            width={1536}
+            height={1024}
+            loading="lazy"
+          />
+          <div className="absolute inset-0 bg-background/85" />
+        </div>
+
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-2">
             <div>
               <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">
@@ -385,7 +397,7 @@ function Index() {
                   href="https://www.google.com/maps/dir/?api=1&destination=66+Berrian+Rd,+Stamford,+CT+06905"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-start gap-4 rounded-xl border border-border bg-card p-4 transition-colors hover:bg-muted"
+                  className="flex items-start gap-4 rounded-xl border border-border bg-card/90 p-4 backdrop-blur-sm transition-colors hover:bg-card"
                 >
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-secondary text-secondary-foreground">
                     <MapPin className="h-5 w-5" />
@@ -399,7 +411,7 @@ function Index() {
 
                 <a
                   href="tel:2033593922"
-                  className="flex items-start gap-4 rounded-xl border border-border bg-card p-4 transition-colors hover:bg-muted"
+                  className="flex items-start gap-4 rounded-xl border border-border bg-card/90 p-4 backdrop-blur-sm transition-colors hover:bg-card"
                 >
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-secondary text-secondary-foreground">
                     <Phone className="h-5 w-5" />
@@ -411,7 +423,7 @@ function Index() {
                   </div>
                 </a>
 
-                <div className="flex items-start gap-4 rounded-xl border border-border bg-card p-4">
+                <div className="flex items-start gap-4 rounded-xl border border-border bg-card/90 p-4 backdrop-blur-sm">
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-secondary text-secondary-foreground">
                     <Clock className="h-5 w-5" />
                   </div>
@@ -426,7 +438,7 @@ function Index() {
               </div>
             </div>
 
-            <div className="overflow-hidden rounded-2xl border border-border bg-card shadow-sm">
+            <div className="overflow-hidden rounded-2xl border border-border bg-card/90 shadow-sm backdrop-blur-sm">
               <iframe
                 title="Peter's Party Fixins location map"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3011.1234567890123!2d-73.54312345678901!3d41.12345678901234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNjYgQmVycmlhbiBSZCwgU3RhbWZvcmQsIENUIDA2OTA1!5e0!3m2!1sen!2sus!4v1234567890123"
