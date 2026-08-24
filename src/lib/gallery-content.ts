@@ -1,0 +1,95 @@
+import imgTents from "@/assets/svc-tents.jpg";
+import imgChairs from "@/assets/svc-chairs.jpg";
+import imgTables from "@/assets/svc-tables.jpg";
+import imgTableware from "@/assets/svc-tableware.jpg";
+import imgDanceFloor from "@/assets/svc-dancefloor.jpg";
+import imgDelivery from "@/assets/svc-delivery.jpg";
+import imgWeddingTent from "@/assets/gal-wedding-tent.jpg";
+import imgBackyard from "@/assets/gal-backyard-party.jpg";
+import imgPlaceSetting from "@/assets/gal-place-setting.jpg";
+import imgDancing from "@/assets/gal-dancing.jpg";
+
+export type GalleryCategory =
+  | "Tents"
+  | "Tables & Chairs"
+  | "Tableware"
+  | "Dance Floors"
+  | "Delivery & Setup";
+
+export type GalleryPhoto = {
+  src: string;
+  alt: string;
+  caption: string;
+  category: GalleryCategory;
+};
+
+export const galleryCategories: GalleryCategory[] = [
+  "Tents",
+  "Tables & Chairs",
+  "Tableware",
+  "Dance Floors",
+  "Delivery & Setup",
+];
+
+export const galleryPhotos: GalleryPhoto[] = [
+  {
+    src: imgWeddingTent,
+    alt: "Wedding reception under a white pole tent lit with string lights",
+    caption: "Tented wedding reception in Stamford",
+    category: "Tents",
+  },
+  {
+    src: imgTents,
+    alt: "White event tent set up on a green lawn",
+    caption: "Frame tent ready for an afternoon celebration",
+    category: "Tents",
+  },
+  {
+    src: imgBackyard,
+    alt: "Backyard birthday party with folding tables, colorful linens and balloons",
+    caption: "Backyard birthday with tables, chairs and a canopy",
+    category: "Tents",
+  },
+  {
+    src: imgChairs,
+    alt: "Rows of gold Chiavari chairs at an event",
+    caption: "Chiavari chairs lined up for the ceremony",
+    category: "Tables & Chairs",
+  },
+  {
+    src: imgTables,
+    alt: "Round banquet tables dressed with white linens",
+    caption: "Round banquet tables with crisp linens",
+    category: "Tables & Chairs",
+  },
+  {
+    src: imgPlaceSetting,
+    alt: "Elegant place setting with gold flatware and glassware",
+    caption: "Polished place settings down to the last fork",
+    category: "Tableware",
+  },
+  {
+    src: imgTableware,
+    alt: "Close-up of plates, glassware and flatware on a table",
+    caption: "Plates, glassware and serving pieces",
+    category: "Tableware",
+  },
+  {
+    src: imgDancing,
+    alt: "Guests dancing on a wooden dance floor under string lights",
+    caption: "Dance floor in full swing",
+    category: "Dance Floors",
+  },
+  {
+    src: imgDanceFloor,
+    alt: "Portable wooden dance floor with string lights above",
+    caption: "Portable dance floor installed and ready",
+    category: "Dance Floors",
+  },
+  {
+    src: imgDelivery,
+    alt: "Rental equipment being unloaded from a delivery truck",
+    caption: "Delivery and setup throughout Fairfield County",
+    category: "Delivery & Setup",
+  },
+];
