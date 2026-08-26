@@ -33,8 +33,18 @@ export const Route = createFileRoute("/gallery")({
 });
 
 function GalleryPage() {
-  const [activeCategory, setActiveCategory] = useState<string>("All");
+  const { category } = Route.useSearch();
+  const initial =
+    category && (galleryCategories as string[]).includes(category)
+      ? category
+      : "All";
+  const [activeCategory, setActiveCategory] = useState<string>(initial);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+
+  useEffect(() => {
+    setActiveCategory(initial);
+    setLightboxIndex(null);
+  }, [initial]);
 
   const photos =
     activeCategory === "All"
