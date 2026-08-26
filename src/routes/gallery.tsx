@@ -1,6 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useCallback, useEffect, useState } from "react";
-import { Phone, Tent, X, ChevronLeft, ChevronRight } from "lucide-react";
+import { Phone, X, ChevronLeft, ChevronRight } from "lucide-react";
+
+import logoHeader from "@/assets/logo-header.png";
 
 import {
   galleryCategories,
@@ -78,10 +80,11 @@ function GalleryPage() {
       <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur-sm">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <Link to="/" className="flex items-center gap-2 text-navy">
-            <Tent className="h-7 w-7 text-primary" />
-            <span className="hidden text-lg font-bold tracking-tight sm:inline">
-              Peter's Party Fixins
-            </span>
+            <img
+              src={logoHeader}
+              alt="Peter's Party Fixins"
+              className="h-12 w-auto sm:h-14"
+            />
           </Link>
           <nav className="flex items-center gap-6">
             <Link

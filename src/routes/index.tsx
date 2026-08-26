@@ -16,6 +16,7 @@ import heroImage from "@/assets/hero-party.jpg";
 import aboutBg from "@/assets/about-bg.jpg";
 import contactBg from "@/assets/contact-bg.jpg";
 import logoV3 from "@/assets/peters-party-logo-v3.png";
+import logoHeader from "@/assets/logo-header.png";
 import { BookingSection } from "@/components/BookingSection";
 import { navLinks, services, reviews } from "@/lib/home-content";
 
@@ -55,10 +56,11 @@ function Index() {
       <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur-sm">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <a href="#" className="flex items-center gap-2 text-navy">
-            <Tent className="h-7 w-7 text-primary" />
-            <span className="hidden text-lg font-bold tracking-tight sm:inline">
-              Peter's Party Fixins
-            </span>
+            <img
+              src={logoHeader}
+              alt="Peter's Party Fixins"
+              className="h-12 w-auto sm:h-14"
+            />
           </a>
 
           <nav className="hidden items-center gap-8 md:flex">
