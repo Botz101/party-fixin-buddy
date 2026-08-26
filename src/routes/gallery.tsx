@@ -8,6 +8,9 @@ import {
 } from "@/lib/gallery-content";
 
 export const Route = createFileRoute("/gallery")({
+  validateSearch: (search: Record<string, unknown>) => ({
+    category: typeof search['category'] === "string" ? search['category'] : undefined,
+  }),
   head: () => ({
     meta: [
       { title: "Photo Gallery | Peter's Party Fixins Rentals in Stamford, CT" },
