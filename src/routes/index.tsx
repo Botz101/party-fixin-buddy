@@ -218,6 +218,12 @@ function Index() {
                     {service.title}
                   </h3>
                   <p className="mt-2 text-muted-foreground">{service.description}</p>
+                  <a
+                    href={`/gallery?category=${encodeURIComponent(service.galleryCategory)}`}
+                    className="mt-4 inline-flex items-center text-sm font-medium text-primary hover:underline"
+                  >
+                    View {service.title.toLowerCase()} gallery →
+                  </a>
                 </div>
               </div>
             ))}

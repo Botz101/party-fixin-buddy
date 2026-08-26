@@ -28,6 +28,7 @@ export const services = [
     image: imgTents,
     icon: Tent,
     title: "Tents & Canopies",
+    galleryCategory: "Tents",
     description:
       "Elegant frame and pole tents in a range of sizes to keep your guests comfortable rain or shine.",
   },
@@ -35,6 +36,7 @@ export const services = [
     image: imgChairs,
     icon: Armchair,
     title: "Chairs",
+    galleryCategory: "Tables & Chairs",
     description:
       "Folding chairs, Chiavari chairs, and padded seating options to match any event style.",
   },
@@ -42,6 +44,7 @@ export const services = [
     image: imgTables,
     icon: Table2,
     title: "Tables & Linens",
+    galleryCategory: "Tables & Chairs",
     description:
       "Round, rectangular, and cocktail tables with crisp linens in classic and festive colors.",
   },
@@ -49,6 +52,7 @@ export const services = [
     image: imgTableware,
     icon: UtensilsCrossed,
     title: "Tableware",
+    galleryCategory: "Tableware",
     description:
       "Plates, flatware, glassware, and serving pieces so every place setting looks polished.",
   },
@@ -56,6 +60,7 @@ export const services = [
     image: imgDanceFloor,
     icon: Music,
     title: "Dance Floors",
+    galleryCategory: "Dance Floors",
     description:
       "Portable dance floors and staging to create a dedicated space for toasts and dancing.",
   },
@@ -63,6 +68,7 @@ export const services = [
     image: imgDelivery,
     icon: Truck,
     title: "Delivery & Setup",
+    galleryCategory: "Delivery & Setup",
     description:
       "Reliable delivery, professional setup, and prompt breakdown throughout Fairfield County.",
   },

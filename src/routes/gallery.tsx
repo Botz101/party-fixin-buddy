@@ -8,6 +8,9 @@ import {
 } from "@/lib/gallery-content";
 
 export const Route = createFileRoute("/gallery")({
+  validateSearch: (search: Record<string, unknown>) => ({
+    category: typeof search['category'] === "string" ? search['category'] : undefined,
+  }),
   head: () => ({
     meta: [
       { title: "Photo Gallery | Peter's Party Fixins Rentals in Stamford, CT" },
@@ -30,8 +33,18 @@ export const Route = createFileRoute("/gallery")({
 });
 
 function GalleryPage() {
-  const [activeCategory, setActiveCategory] = useState<string>("All");
+  const { category } = Route.useSearch();
+  const initial =
+    category && (galleryCategories as string[]).includes(category)
+      ? category
+      : "All";
+  const [activeCategory, setActiveCategory] = useState<string>(initial);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+
+  useEffect(() => {
+    setActiveCategory(initial);
+    setLightboxIndex(null);
+  }, [initial]);
 
   const photos =
     activeCategory === "All"
