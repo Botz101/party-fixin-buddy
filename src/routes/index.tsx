@@ -15,7 +15,7 @@ import {
 import heroImage from "@/assets/hero-party.jpg";
 import aboutBg from "@/assets/about-bg.jpg";
 import contactBg from "@/assets/contact-bg.jpg";
-import logoTransparent from "@/assets/peters-party-logo-transparent.png";
+import logoV3 from "@/assets/peters-party-logo-v3.png";
 import { BookingSection } from "@/components/BookingSection";
 import { navLinks, services, reviews } from "@/lib/home-content";
 
@@ -183,7 +183,7 @@ function Index() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <img
-              src={logoTransparent}
+              src={logoV3}
               alt="Peter's Party Fixins"
               className="mx-auto mb-8 h-48 w-auto sm:h-56 lg:h-64"
             />
