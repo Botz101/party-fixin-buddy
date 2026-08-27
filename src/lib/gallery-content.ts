@@ -18,6 +18,13 @@ import flatCroydon from "@/assets/f-croydon-flatware-2-web-300x300.jpg.asset.jso
 import flatEmpire from "@/assets/f-empire-stainless-1-web-300x300.jpg.asset.json";
 import flatFan from "@/assets/f-fan-stainless-1-web-300x300.jpg.asset.json";
 import flatMilano from "@/assets/f-milano-stainless-1-web-2-300x300-2.jpg.asset.json";
+import flatRattan from "@/assets/f-rattan-stainless-1-web-300x300.jpg.asset.json";
+import flatRegencyGold from "@/assets/f-regency-gold-2-web-1-300x300.jpg.asset.json";
+import flatVenice from "@/assets/f-venice-stainless-1-web-1-300x300.jpg.asset.json";
+import flatBlackMatte from "@/assets/flatware-black-matte-1-web-1-1-300x300.jpg.asset.json";
+import flatCopper from "@/assets/flatware-copper-1-web-1-300x300.jpg.asset.json";
+import flatGoldParker from "@/assets/flatware-gold-parker-1-web-1-300x300.jpg.asset.json";
+import flatHammeredStainless from "@/assets/hammered-stainless-silverware-1-web-2-300x300.jpg.asset.json";
 
 export type GalleryCategory =
   | "Tents"
@@ -154,6 +161,48 @@ export const galleryPhotos: GalleryPhoto[] = [
     src: flatMilano.url,
     alt: "Milano stainless flatware set",
     caption: "Milano stainless flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatRattan.url,
+    alt: "Rattan stainless flatware set",
+    caption: "Rattan stainless flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatRegencyGold.url,
+    alt: "Regency gold ornate flatware set",
+    caption: "Regency Gold flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatVenice.url,
+    alt: "Venice stainless flatware set",
+    caption: "Venice stainless flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatBlackMatte.url,
+    alt: "Black matte flatware set",
+    caption: "Black Matte flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatCopper.url,
+    alt: "Copper flatware set",
+    caption: "Copper flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatGoldParker.url,
+    alt: "Gold Parker flatware set",
+    caption: "Gold Parker flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatHammeredStainless.url,
+    alt: "Hammered stainless flatware set",
+    caption: "Hammered Stainless flatware",
     category: "Tableware",
   },
   {
