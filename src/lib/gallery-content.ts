@@ -8,6 +8,16 @@ import imgWeddingTent from "@/assets/gal-wedding-tent.jpg";
 import imgBackyard from "@/assets/gal-backyard-party.jpg";
 import imgPlaceSetting from "@/assets/gal-place-setting.jpg";
 import imgDancing from "@/assets/gal-dancing.jpg";
+import flatGoldHammered from "@/assets/131goldhammered-.jpg.asset.json";
+import flatJasper from "@/assets/132-jasperflatwareweb-300x300.jpg.asset.json";
+import flatAvalon from "@/assets/f-avalon-stainless-1-web-300x300.jpg.asset.json";
+import flatBentley from "@/assets/f-bentley-silver-1-web-3-300x288.jpg.asset.json";
+import flatBlackGold from "@/assets/f-black-gold-stiletto-1-web-2-300x300.jpg.asset.json";
+import flatBlackSilver from "@/assets/f-black-silver-stiletto-1-web-2-300x300.jpg.asset.json";
+import flatCroydon from "@/assets/f-croydon-flatware-2-web-300x300.jpg.asset.json";
+import flatEmpire from "@/assets/f-empire-stainless-1-web-300x300.jpg.asset.json";
+import flatFan from "@/assets/f-fan-stainless-1-web-300x300.jpg.asset.json";
+import flatMilano from "@/assets/f-milano-stainless-1-web-2-300x300-2.jpg.asset.json";
 
 export type GalleryCategory =
   | "Tents"
