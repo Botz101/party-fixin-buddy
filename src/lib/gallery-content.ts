@@ -8,6 +8,16 @@ import imgWeddingTent from "@/assets/gal-wedding-tent.jpg";
 import imgBackyard from "@/assets/gal-backyard-party.jpg";
 import imgPlaceSetting from "@/assets/gal-place-setting.jpg";
 import imgDancing from "@/assets/gal-dancing.jpg";
+import flatGoldHammered from "@/assets/131goldhammered-.jpg.asset.json";
+import flatJasper from "@/assets/132-jasperflatwareweb-300x300.jpg.asset.json";
+import flatAvalon from "@/assets/f-avalon-stainless-1-web-300x300.jpg.asset.json";
+import flatBentley from "@/assets/f-bentley-silver-1-web-3-300x288.jpg.asset.json";
+import flatBlackGold from "@/assets/f-black-gold-stiletto-1-web-2-300x300.jpg.asset.json";
+import flatBlackSilver from "@/assets/f-black-silver-stiletto-1-web-2-300x300.jpg.asset.json";
+import flatCroydon from "@/assets/f-croydon-flatware-2-web-300x300.jpg.asset.json";
+import flatEmpire from "@/assets/f-empire-stainless-1-web-300x300.jpg.asset.json";
+import flatFan from "@/assets/f-fan-stainless-1-web-300x300.jpg.asset.json";
+import flatMilano from "@/assets/f-milano-stainless-1-web-2-300x300-2.jpg.asset.json";
 
 export type GalleryCategory =
   | "Tents"
@@ -85,6 +95,66 @@ export const galleryPhotos: GalleryPhoto[] = [
     alt: "Portable wooden dance floor with string lights above",
     caption: "Portable dance floor installed and ready",
     category: "Dance Floors",
+  },
+  {
+    src: flatGoldHammered.url,
+    alt: "Gold hammered flatware set",
+    caption: "Gold Hammered flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatJasper.url,
+    alt: "Jasper gold flatware set",
+    caption: "Jasper gold flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatAvalon.url,
+    alt: "Avalon stainless flatware set",
+    caption: "Avalon stainless flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatBentley.url,
+    alt: "Bentley silver flatware set",
+    caption: "Bentley silver flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatBlackGold.url,
+    alt: "Black and gold Stiletto flatware set",
+    caption: "Black & Gold Stiletto flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatBlackSilver.url,
+    alt: "Black and silver Stiletto flatware set",
+    caption: "Black & Silver Stiletto flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatCroydon.url,
+    alt: "Croydon flatware set",
+    caption: "Croydon flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatEmpire.url,
+    alt: "Empire stainless flatware set",
+    caption: "Empire stainless flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatFan.url,
+    alt: "Fan stainless flatware set",
+    caption: "Fan stainless flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatMilano.url,
+    alt: "Milano stainless flatware set",
+    caption: "Milano stainless flatware",
+    category: "Tableware",
   },
   {
     src: imgDelivery,
