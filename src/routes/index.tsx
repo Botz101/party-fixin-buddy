@@ -25,20 +25,20 @@ import { navLinks, services, reviews } from "@/lib/home-content";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Peter's Party Fixins | Party Equipment Rentals in Westchester Counties Fairfield NY" },
+      { title: "Peter's Party Fixins | Party Equipment Rentals in Westchester Counties, NY" },
       {
         name: "description",
         content:
-          "Peter's Party Fixins is a trusted party equipment rental service in Westchester Counties Fairfield NY. Rent tents, tables, chairs, linens, and more for weddings, birthdays, and celebrations.",
+          "Peter's Party Fixins is a trusted party equipment rental service in Westchester Counties, NY. Rent tents, tables, chairs, linens, and more for weddings, birthdays, and celebrations.",
       },
       {
         property: "og:title",
-        content: "Peter's Party Fixins | Party Equipment Rentals in Westchester Counties Fairfield NY",
+        content: "Peter's Party Fixins | Party Equipment Rentals in Westchester Counties, NY",
       },
       {
         property: "og:description",
         content:
-          "Quality party rentals for every celebration. Tents, tables, chairs, linens, and more in Westchester Counties Fairfield NY.",
+          "Quality party rentals for every celebration. Tents, tables, chairs, linens, and more in Westchester Counties, NY.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
