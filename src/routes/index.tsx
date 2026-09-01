@@ -16,7 +16,7 @@ import heroImage from "@/assets/hero-party.jpg";
 import aboutBg from "@/assets/about-bg.jpg";
 import contactBg from "@/assets/contact-bg.jpg";
 import logoV3 from "@/assets/peters-party-logo-v3.png";
-import logoHeader from "@/assets/logo-header.png";
+import logoHeader from "@/assets/logo-header.png.asset.json";
 import { BookingSection } from "@/components/BookingSection";
 import { navLinks, services, reviews } from "@/lib/home-content";
 
