@@ -57,7 +57,7 @@ function Index() {
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <a href="#" className="flex items-center gap-2 text-navy">
             <img
-              src={logoHeader}
+              src={logoHeader.url}
               alt="Peter's Party Fixins"
               className="h-12 w-auto sm:h-14"
             />
