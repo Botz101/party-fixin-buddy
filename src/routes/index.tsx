@@ -389,20 +389,8 @@ function Index() {
       </section>
 
       {/* Contact / Location */}
-      <section id="contact" className="relative overflow-hidden border-t border-border py-20 lg:py-28">
-        <div className="absolute inset-0">
-          <img
-            src={contactBg}
-            alt="Party rental storefront with chairs, tables, and equipment ready for delivery"
-            className="h-full w-full object-cover"
-            width={1536}
-            height={1024}
-            loading="lazy"
-          />
-          <div className="absolute inset-0 bg-background/85" />
-        </div>
-
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section id="contact" className="border-t border-border py-20 lg:py-28">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-2">
             <div>
               <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">
