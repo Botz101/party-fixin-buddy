@@ -310,8 +310,20 @@ function Index() {
 
       {/* Reviews */}
 
-      <section id="reviews" className="py-20 lg:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section id="reviews" className="relative overflow-hidden py-20 lg:py-28">
+        <div className="absolute inset-0">
+          <img
+            src={reviewsBg}
+            alt="Guests celebrating under an elegant tent at golden hour"
+            className="h-full w-full object-cover"
+            width={1536}
+            height={1024}
+            loading="lazy"
+          />
+          <div className="absolute inset-0 bg-background/85" />
+        </div>
+
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">
               What Customers Are Saying
