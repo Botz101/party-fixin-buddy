@@ -185,7 +185,7 @@ function Index() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <img
-              src={logoV3}
+              src={logoServices.url}
               alt="Peter's Party Fixins"
               className="mx-auto mb-8 h-48 w-auto sm:h-56 lg:h-64"
             />
