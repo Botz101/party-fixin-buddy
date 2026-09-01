@@ -24,20 +24,20 @@ import { navLinks, services, reviews } from "@/lib/home-content";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Peter's Party Fixins | Party Equipment Rentals in Westchester County, NY" },
+      { title: "Peter's Party Fixins | Party Equipment Rentals in Westchester Counties Fairfield NY" },
       {
         name: "description",
         content:
-          "Peter's Party Fixins is a trusted party equipment rental service in Westchester County, New York. Rent tents, tables, chairs, linens, and more for weddings, birthdays, and celebrations.",
+          "Peter's Party Fixins is a trusted party equipment rental service in Westchester Counties Fairfield NY. Rent tents, tables, chairs, linens, and more for weddings, birthdays, and celebrations.",
       },
       {
         property: "og:title",
-        content: "Peter's Party Fixins | Party Equipment Rentals in Westchester County, NY",
+        content: "Peter's Party Fixins | Party Equipment Rentals in Westchester Counties Fairfield NY",
       },
       {
         property: "og:description",
         content:
-          "Quality party rentals for every celebration. Tents, tables, chairs, linens, and more in Westchester County, New York.",
+          "Quality party rentals for every celebration. Tents, tables, chairs, linens, and more in Westchester Counties Fairfield NY.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -143,7 +143,7 @@ function Index() {
               <span>4.3 rating on Google Reviews</span>
             </div>
             <h1 className="text-4xl font-bold leading-tight tracking-tight text-navy sm:text-5xl lg:text-6xl">
-              Celebrations Done Beautifully in Westchester County, NY
+              Celebrations Done Beautifully in Westchester Counties Fairfield NY
             </h1>
             <p className="mt-6 text-lg text-foreground/80 sm:text-xl">
               Peter's Party Fixins rents tents, tables, chairs, linens, and more
