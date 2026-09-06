@@ -29,7 +29,9 @@ import flatHammeredStainless from "@/assets/hammered-stainless-silverware-1-web-
 
 export type GalleryCategory =
   | "Tents"
-  | "Tables & Chairs"
+  | "Tables"
+  | "Chairs"
+  | "Linens"
   | "Tableware"
   | "Dance Floors"
   | "Delivery & Setup";
@@ -44,7 +46,9 @@ export type GalleryPhoto = {
 
 export const galleryCategories: GalleryCategory[] = [
   "Tents",
-  "Tables & Chairs",
+  "Tables",
+  "Chairs",
+  "Linens",
   "Tableware",
   "Dance Floors",
   "Delivery & Setup",
@@ -73,19 +77,19 @@ export const galleryPhotos: GalleryPhoto[] = [
     src: imgChairs,
     alt: "Rows of gold Chiavari chairs at an event",
     caption: "Chiavari chairs lined up for the ceremony",
-    category: "Tables & Chairs",
+    category: "Chairs",
   },
   {
     src: imgTables,
     alt: "Round banquet tables dressed with white linens",
     caption: "Round banquet tables with crisp linens",
-    category: "Tables & Chairs",
+    category: "Tables",
   },
   {
     src: imgLinens,
     alt: "Round banquet table with elegant linens",
     caption: "Linens",
-    category: "Tables & Chairs",
+    category: "Linens",
     link: "https://fabric-collection.com/",
   },
   {
