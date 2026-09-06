@@ -1,3 +1,3 @@
 # Peter's Party Fixins — Task Roadmap
 
-- [x] Split gallery "Tables & Chairs" into separate "Tables" and "Chairs" categories
+- [x] Combine Linens into Tables category with linens photos shown first
