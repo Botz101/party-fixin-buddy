@@ -36,7 +36,7 @@ export const services = [
     image: imgChairs,
     icon: Armchair,
     title: "Chairs",
-    galleryCategory: "Tables & Chairs",
+    galleryCategory: "Chairs",
     description:
       "Folding chairs, Chiavari chairs, and padded seating options to match any event style.",
   },
@@ -44,7 +44,7 @@ export const services = [
     image: imgTables,
     icon: Table2,
     title: "Tables & Linens",
-    galleryCategory: "Linens",
+    galleryCategory: "Tables",
     description:
       "Round, rectangular, and cocktail tables with crisp linens in classic and festive colors.",
   },
