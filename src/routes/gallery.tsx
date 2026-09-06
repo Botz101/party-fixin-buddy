@@ -143,11 +143,18 @@ function GalleryPage() {
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {photos.map((photo, i) => (
-            <button
+            <div
               key={photo.src}
-              type="button"
+              role="button"
+              tabIndex={0}
               onClick={() => setLightboxIndex(i)}
-              className="group overflow-hidden rounded-2xl border border-border bg-card text-left shadow-sm transition-shadow hover:shadow-lg"
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  setLightboxIndex(i);
+                }
+              }}
+              className="group cursor-pointer overflow-hidden rounded-2xl border border-border bg-card text-left shadow-sm transition-shadow hover:shadow-lg"
             >
               <div className="aspect-[3/2] overflow-hidden">
                 <img
@@ -166,8 +173,19 @@ function GalleryPage() {
                 <p className="mt-1 text-sm text-foreground/80">
                   {photo.caption}
                 </p>
+                {photo.link && (
+                  <a
+                    href={photo.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                    className="mt-2 inline-block text-sm font-medium text-primary underline-offset-2 hover:underline"
+                  >
+                    Click here
+                  </a>
+                )}
               </div>
-            </button>
+            </div>
           ))}
         </div>
       </main>

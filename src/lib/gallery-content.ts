@@ -1,6 +1,7 @@
 import imgTents from "@/assets/svc-tents.jpg";
 import imgChairs from "@/assets/svc-chairs.jpg";
 import imgTables from "@/assets/svc-tables.jpg";
+import imgLinens from "@/assets/gal-linens.jpg";
 import imgTableware from "@/assets/svc-tableware.jpg";
 import imgDanceFloor from "@/assets/svc-dancefloor.jpg";
 import imgDelivery from "@/assets/svc-delivery.jpg";
@@ -38,6 +39,7 @@ export type GalleryPhoto = {
   alt: string;
   caption: string;
   category: GalleryCategory;
+  link?: string;
 };
 
 export const galleryCategories: GalleryCategory[] = [
@@ -78,6 +80,13 @@ export const galleryPhotos: GalleryPhoto[] = [
     alt: "Round banquet tables dressed with white linens",
     caption: "Round banquet tables with crisp linens",
     category: "Tables & Chairs",
+  },
+  {
+    src: imgLinens,
+    alt: "Round banquet table with elegant linens",
+    caption: "Linens",
+    category: "Tables & Chairs",
+    link: "https://fabric-collection.com/",
   },
   {
     src: imgPlaceSetting,
