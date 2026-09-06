@@ -25,7 +25,7 @@ export const Route = createFileRoute("/gallery")({
       {
         property: "og:description",
         content:
-          "Real rental photos by category: tents, tables and chairs, tableware, dance floors, delivery and setup.",
+          "Real rental photos by category: tents, tables and chairs, linens, tableware, dance floors, delivery and setup.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
