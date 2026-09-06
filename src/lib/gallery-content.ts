@@ -31,7 +31,6 @@ export type GalleryCategory =
   | "Tents"
   | "Tables"
   | "Chairs"
-  | "Linens"
   | "Tableware"
   | "Dance Floors"
   | "Delivery & Setup";
@@ -48,7 +47,6 @@ export const galleryCategories: GalleryCategory[] = [
   "Tents",
   "Tables",
   "Chairs",
-  "Linens",
   "Tableware",
   "Dance Floors",
   "Delivery & Setup",
