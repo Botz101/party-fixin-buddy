@@ -30,6 +30,7 @@ import flatHammeredStainless from "@/assets/hammered-stainless-silverware-1-web-
 export type GalleryCategory =
   | "Tents"
   | "Tables & Chairs"
+  | "Linens"
   | "Tableware"
   | "Dance Floors"
   | "Delivery & Setup";
@@ -45,6 +46,7 @@ export type GalleryPhoto = {
 export const galleryCategories: GalleryCategory[] = [
   "Tents",
   "Tables & Chairs",
+  "Linens",
   "Tableware",
   "Dance Floors",
   "Delivery & Setup",
