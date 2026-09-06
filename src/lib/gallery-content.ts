@@ -77,13 +77,13 @@ export const galleryPhotos: GalleryPhoto[] = [
     src: imgChairs,
     alt: "Rows of gold Chiavari chairs at an event",
     caption: "Chiavari chairs lined up for the ceremony",
-    category: "Tables & Chairs",
+    category: "Chairs",
   },
   {
     src: imgTables,
     alt: "Round banquet tables dressed with white linens",
     caption: "Round banquet tables with crisp linens",
-    category: "Tables & Chairs",
+    category: "Tables",
   },
   {
     src: imgLinens,
