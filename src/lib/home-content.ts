@@ -44,7 +44,7 @@ export const services = [
     image: imgTables,
     icon: Table2,
     title: "Tables & Linens",
-    galleryCategory: "Tables & Chairs",
+    galleryCategory: "Linens",
     description:
       "Round, rectangular, and cocktail tables with crisp linens in classic and festive colors.",
   },
