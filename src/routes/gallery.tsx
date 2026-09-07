@@ -181,7 +181,7 @@ function GalleryPage() {
                     onClick={(e) => e.stopPropagation()}
                     className="mt-2 inline-block text-sm font-medium text-primary underline-offset-2 hover:underline"
                   >
-                    Click here
+                    Click Here For LINENS
                   </a>
                 )}
               </div>
