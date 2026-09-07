@@ -19,13 +19,13 @@ export const Route = createFileRoute("/gallery")({
       {
         name: "description",
         content:
-          "Browse real photos of tents, linens and chairs, tableware, dance floors and setups from Peter's Party Fixins events across Stamford and Fairfield County.",
+          "Browse real photos of tents, linens and chairs, tableware, dance floors, tables and setups from Peter's Party Fixins events across Stamford and Fairfield County.",
       },
       { property: "og:title", content: "Photo Gallery | Peter's Party Fixins" },
       {
         property: "og:description",
         content:
-          "Real rental photos by category: tents, linens and chairs, tableware, dance floors, delivery and setup.",
+          "Real rental photos by category: tents, linens and chairs, tableware, dance floors, and tables.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
