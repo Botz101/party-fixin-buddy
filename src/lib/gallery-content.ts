@@ -88,7 +88,7 @@ export const galleryPhotos: GalleryPhoto[] = [
     src: imgTables,
     alt: "Round banquet tables dressed with white linens",
     caption: "Round banquet tables",
-    category: "Linens",
+    category: "Tables",
   },
   {
     src: imgPlaceSetting,
