@@ -68,7 +68,7 @@ export const services = [
     image: imgDelivery,
     icon: Truck,
     title: "Delivery & Setup",
-    galleryCategory: "Tables",
+    galleryCategory: "Delivery & Setup",
     description:
       "Reliable delivery, professional setup, and prompt breakdown throughout Fairfield County.",
   },
