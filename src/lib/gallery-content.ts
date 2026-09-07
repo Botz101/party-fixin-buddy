@@ -26,6 +26,12 @@ import flatBlackMatte from "@/assets/flatware-black-matte-1-web-1-1-300x300.jpg.
 import flatCopper from "@/assets/flatware-copper-1-web-1-300x300.jpg.asset.json";
 import flatGoldParker from "@/assets/flatware-gold-parker-1-web-1-300x300.jpg.asset.json";
 import flatHammeredStainless from "@/assets/hammered-stainless-silverware-1-web-2-300x300.jpg.asset.json";
+import chairSilverChiavari from "@/assets/chair-Bar1.jpg.asset.json";
+import chairBlackChiavari from "@/assets/chair-Bar3.jpg.asset.json";
+import chairWhiteFolding from "@/assets/chair-pad1.jpg.asset.json";
+import chairBlackFolding from "@/assets/chair-pad2.jpg.asset.json";
+import chairMahoganyFolding from "@/assets/chair-pad3.jpg.asset.json";
+import chairNaturalFolding from "@/assets/chair-pad4.jpg.asset.json";
 
 export type GalleryCategory =
   | "Tents"
@@ -75,6 +81,42 @@ export const galleryPhotos: GalleryPhoto[] = [
     src: imgChairs,
     alt: "Rows of gold Chiavari chairs at an event",
     caption: "Chiavari chairs lined up for the ceremony",
+    category: "Chairs",
+  },
+  {
+    src: chairSilverChiavari.url,
+    alt: "Silver Chiavari chair with elegant spindle back",
+    caption: "Silver Chiavari chair — a classic ballroom look",
+    category: "Chairs",
+  },
+  {
+    src: chairBlackChiavari.url,
+    alt: "Black Chiavari chair with elegant spindle back",
+    caption: "Black Chiavari chair — sleek and formal",
+    category: "Chairs",
+  },
+  {
+    src: chairWhiteFolding.url,
+    alt: "White resin padded folding chair",
+    caption: "White padded folding chair — bright and comfortable",
+    category: "Chairs",
+  },
+  {
+    src: chairBlackFolding.url,
+    alt: "Black resin padded folding chair",
+    caption: "Black padded folding chair — clean and modern",
+    category: "Chairs",
+  },
+  {
+    src: chairMahoganyFolding.url,
+    alt: "Mahogany wood padded folding chair",
+    caption: "Mahogany wood folding chair with padded seat",
+    category: "Chairs",
+  },
+  {
+    src: chairNaturalFolding.url,
+    alt: "Natural wood padded folding chair",
+    caption: "Natural wood folding chair with padded seat",
     category: "Chairs",
   },
   {
