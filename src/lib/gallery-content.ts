@@ -33,7 +33,7 @@ export type GalleryCategory =
   | "Chairs"
   | "Tableware"
   | "Dance Floors"
-  | "Delivery & Setup";
+  | "Tables";
 
 export type GalleryPhoto = {
   src: string;
@@ -49,7 +49,7 @@ export const galleryCategories: GalleryCategory[] = [
   "Chairs",
   "Tableware",
   "Dance Floors",
-  "Delivery & Setup",
+  "Tables",
 ];
 
 export const galleryPhotos: GalleryPhoto[] = [
@@ -220,6 +220,6 @@ export const galleryPhotos: GalleryPhoto[] = [
     src: imgDelivery,
     alt: "Rental equipment being unloaded from a delivery truck",
     caption: "Delivery and setup throughout Fairfield County",
-    category: "Delivery & Setup",
+    category: "Tables",
   },
 ];
