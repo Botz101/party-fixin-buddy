@@ -29,7 +29,7 @@ import flatHammeredStainless from "@/assets/hammered-stainless-silverware-1-web-
 
 export type GalleryCategory =
   | "Tents"
-  | "Linens"
+  | "Tables"
   | "Chairs"
   | "Tableware"
   | "Dance Floors"
@@ -45,7 +45,7 @@ export type GalleryPhoto = {
 
 export const galleryCategories: GalleryCategory[] = [
   "Tents",
-  "Linens",
+  "Tables",
   "Chairs",
   "Tableware",
   "Dance Floors",
@@ -80,15 +80,15 @@ export const galleryPhotos: GalleryPhoto[] = [
   {
     src: imgLinens,
     alt: "Round banquet table with elegant linens",
-    caption: "Elegant table coverings",
-    category: "Linens",
+    caption: "Linens",
+    category: "Tables",
     link: "https://fabric-collection.com/",
   },
   {
     src: imgTables,
     alt: "Round banquet tables dressed with white linens",
-    caption: "Round banquet tables",
-    category: "Linens",
+    caption: "Round banquet tables with crisp linens",
+    category: "Tables",
   },
   {
     src: imgPlaceSetting,
