@@ -153,13 +153,13 @@ export const galleryPhotos: GalleryPhoto[] = [
   {
     src: tableCocktail.url,
     alt: "Cocktail tables with round tops",
-    caption: "Cocktail\u00a0\nSize: 24'' 30'' 36''",
+    caption: "Cocktail\u00a0 Size: 24''; 30''; 36''",
     category: "Tables",
   },
   {
     src: tableHalfRound.url,
     alt: "Half-round folding table",
-    caption: "Half-round\u00a0 Size: 60'' 72''",
+    caption: "Half-round\u00a0 Size: 60''; 72''",
     category: "Tables",
   },
   {
