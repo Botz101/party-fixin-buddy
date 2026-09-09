@@ -36,7 +36,7 @@ import tableBanquet from "@/assets/table-banquet.png.asset.json";
 import tableCocktail from "@/assets/table-cocktail.png.asset.json";
 import tableRound from "@/assets/table-round.png.asset.json";
 import tableHalfRound from "@/assets/table-half-round-new.jpg.asset.json";
-import tableConference from "@/assets/table-conference.png.asset.json";
+import tableConference from "@/assets/table-conference-new.jpg.asset.json";
 import tableChildrens from "@/assets/table-childrens.png.asset.json";
 
 export type GalleryCategory =
