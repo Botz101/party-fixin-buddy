@@ -32,6 +32,12 @@ import chairWhiteFolding from "@/assets/chair-pad1.jpg.asset.json";
 import chairBlackFolding from "@/assets/chair-pad2.jpg.asset.json";
 import chairMahoganyFolding from "@/assets/chair-pad3.jpg.asset.json";
 import chairNaturalFolding from "@/assets/chair-pad4.jpg.asset.json";
+import tableBanquet from "@/assets/table-banquet.png.asset.json";
+import tableCocktail from "@/assets/table-cocktail.png.asset.json";
+import tableRound from "@/assets/table-round.png.asset.json";
+import tableHalfRound from "@/assets/table-half-round.png.asset.json";
+import tableConference from "@/assets/table-conference.png.asset.json";
+import tableChildrens from "@/assets/table-childrens.png.asset.json";
 
 export type GalleryCategory =
   | "Tents"
