@@ -164,7 +164,7 @@ export const galleryPhotos: GalleryPhoto[] = [
   },
   {
     src: tableConference.url,
-    alt: "Long rectangular conference folding table",
+    alt: "Long rectangular conference folding table with light wood top",
     caption: "Conference\u00a0 Size: 6'x18''; 8'x18''",
     category: "Tables",
   },
