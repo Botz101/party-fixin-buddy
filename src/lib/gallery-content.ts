@@ -147,7 +147,7 @@ export const galleryPhotos: GalleryPhoto[] = [
   {
     src: tableRound.url,
     alt: "Round wooden table tops in multiple sizes",
-    caption: "Round\u00a0 \u00a0Size: 30''; 36''; 42''; 48''; 54''; 60''; 66''; 72''",
+    caption: "Round\u00a0 \u00a0Size: 30''; 36''; 42''; 48''; 54''; 60''; 66''; 72'';84''",
     category: "Tables",
   },
   {
