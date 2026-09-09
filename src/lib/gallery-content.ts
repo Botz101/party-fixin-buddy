@@ -128,7 +128,7 @@ export const galleryPhotos: GalleryPhoto[] = [
   {
     src: imgLinens,
     alt: "Round banquet table with elegant linens",
-    caption: "Linens of all colors",
+    caption: "Linens of all colors, fabric, & prints",
     category: "Tables",
     link: "https://fabric-collection.com/",
   },
