@@ -1,1 +1,310 @@
-import imgTents from "@/assets/svc-tents.jpg";\nimport imgChairs from "@/assets/svc-chairs.jpg";\nimport imgTables from "@/assets/svc-tables.jpg";\nimport imgLinens from "@/assets/gal-linens.jpg";\nimport imgTableware from "@/assets/svc-tableware.jpg";\nimport imgDanceFloor from "@/assets/svc-dancefloor.jpg";\nimport imgDelivery from "@/assets/svc-delivery.jpg";\nimport imgWeddingTent from "@/assets/gal-wedding-tent.jpg";\nimport imgBackyard from "@/assets/gal-backyard-party.jpg";\nimport imgPlaceSetting from "@/assets/gal-place-setting.jpg";\nimport imgDancing from "@/assets/gal-dancing.jpg";\nimport flatGoldHammered from "@/assets/131goldhammered-.jpg.asset.json";\nimport flatJasper from "@/assets/132-jasperflatwareweb-300x300.jpg.asset.json";\nimport flatAvalon from "@/assets/f-avalon-stainless-1-web-300x300.jpg.asset.json";\nimport flatBentley from "@/assets/f-bentley-silver-1-web-3-300x288.jpg.asset.json";\nimport flatBlackGold from "@/assets/f-black-gold-stiletto-1-web-2-300x300.jpg.asset.json";\nimport flatBlackSilver from "@/assets/f-black-silver-stiletto-1-web-2-300x300.jpg.asset.json";\nimport flatCroydon from "@/assets/f-croydon-flatware-2-web-300x300.jpg.asset.json";\nimport flatEmpire from "@/assets/f-empire-stainless-1-web-300x300.jpg.asset.json";\nimport flatFan from "@/assets/f-fan-stainless-1-web-300x300.jpg.asset.json";\nimport flatMilano from "@/assets/f-milano-stainless-1-web-2-300x300-2.jpg.asset.json";\nimport flatRattan from "@/assets/f-rattan-stainless-1-web-300x300.jpg.asset.json";\nimport flatRegencyGold from "@/assets/f-regency-gold-2-web-1-300x300.jpg.asset.json";\nimport flatVenice from "@/assets/f-venice-stainless-1-web-1-300x300.jpg.asset.json";\nimport flatBlackMatte from "@/assets/flatware-black-matte-1-web-1-1-300x300.jpg.asset.json";\nimport flatCopper from "@/assets/flatware-copper-1-web-1-300x300.jpg.asset.json";\nimport flatGoldParker from "@/assets/flatware-gold-parker-1-web-1-300x300.jpg.asset.json";\nimport flatHammeredStainless from "@/assets/hammered-stainless-silverware-1-web-2-300x300.jpg.asset.json";\nimport chairSilverChiavari from "@/assets/chair-Bar1.jpg.asset.json";\nimport chairBlackChiavari from "@/assets/chair-Bar3.jpg.asset.json";\nimport chairWhiteFolding from "@/assets/chair-pad1.jpg.asset.json";\nimport chairBlackFolding from "@/assets/chair-pad2.jpg.asset.json";\nimport chairMahoganyFolding from "@/assets/chair-pad3.jpg.asset.json";\nimport chairNaturalFolding from "@/assets/chair-pad4.jpg.asset.json";\nimport tableBanquet from "@/assets/table-banquet.png.asset.json";\nimport tableCocktail from "@/assets/table-cocktail.png.asset.json";\nimport tableRound from "@/assets/table-round.png.asset.json";\nimport tableHalfRound from "@/assets/table-half-round.png.asset.json";\nimport tableConference from "@/assets/table-conference.png.asset.json";\nimport tableChildrens from "@/assets/table-childrens.png.asset.json";\n\nexport type GalleryCategory =\n  | "Tents"\n  | "Tables"\n  | "Chairs"\n  | "Tableware"\n  | "Dance Floors"\n  | "Delivery & Setup";\n\nexport type GalleryPhoto = {\n  src: string;\n  alt: string;\n  caption: string;\n  category: GalleryCategory;\n  link?: string;\n};\n\nexport const galleryCategories: GalleryCategory[] = [\n  "Tents",\n  "Tables",\n  "Chairs",\n  "Tableware",\n  "Dance Floors",\n  "Delivery & Setup",\n];\n\nexport const galleryPhotos: GalleryPhoto[] = [\n  {\n    src: imgWeddingTent,\n    alt: "Wedding reception under a white pole tent lit with string lights",\n    caption: "Tented wedding reception in Stamford",\n    category: "Tents",\n  },\n  {\n    src: imgTents,\n    alt: "White event tent set up on a green lawn",\n    caption: "Frame tent ready for an afternoon celebration",\n    category: "Tents",\n  },\n  {\n    src: imgBackyard,\n    alt: "Backyard birthday party with folding tables, colorful linens and balloons",\n    caption: "Backyard birthday with tables, chairs and a canopy",\n    category: "Tents",\n  },\n  {\n    src: imgChairs,\n    alt: "Rows of gold Chiavari chairs at an event",\n    caption: "Chiavari chairs lined up for the ceremony",\n    category: "Chairs",\n  },\n  {\n    src: chairSilverChiavari.url,\n    alt: "Silver Chiavari chair with elegant spindle back",\n    caption: "White Chiavari classic ballroom\u00a0",\n    category: "Chairs",\n  },\n  {\n    src: chairBlackChiavari.url,\n    alt: "Black Chiavari chair with elegant spindle back",\n    caption: "Black Chiavari classic ballroom",\n    category: "Chairs",\n  },\n  {\n    src: chairWhiteFolding.url,\n    alt: "White resin padded folding chair",\n    caption: "White padded folding chair",\n    category: "Chairs",\n  },\n  {\n    src: chairBlackFolding.url,\n    alt: "Black resin padded folding chair",\n    caption: "Black padded folding chair",\n    category: "Chairs",\n  },\n  {\n    src: chairMahoganyFolding.url,\n    alt: "Mahogany wood padded folding chair",\n    caption: "Mahogany padded folding chair",\n    category: "Chairs",\n  },\n  {\n    src: chairNaturalFolding.url,\n    alt: "Natural wood padded folding chair",\n    caption: "Natural padded folding chair",\n    category: "Chairs",\n  },\n  {\n    src: imgLinens,\n    alt: "Round banquet table with elegant linens",\n    caption: "Linens of all colors",\n    category: "Tables",\n    link: "https://fabric-collection.com/",\n  },\n  {\n    src: imgTables,\n    alt: "Round banquet tables dressed with white linens",\n    caption: "Round banquet tables with crisp linens",\n    category: "Tables",\n  },\n  {\n    src: tableBanquet.url,\n    alt: "Rectangular banquet folding table",\n    caption: "Banquet   Size:  4'x30'' 6'x24'' 6'x30'' 6'x36'' 6'x42''                                                8'x24'' 8'x30'' 8'x36'' 8'x42''   ",\n    category: "Tables",\n  },\n  {\n    src: tableRound.url,\n    alt: "Round wooden table tops in multiple sizes",\n    caption: "Round\u00a0 \u00a0Size: 30'' 36'' 42'' 48'' 54'' 60'' 66'' 72''",\n    category: "Tables",\n  },\n  {\n    src: tableCocktail.url,\n    alt: "Cocktail tables with round tops",\n    caption: "Cocktail\u00a0\nSize: 24'' 30'' 36''",\n    category: "Tables",\n  },\n  {\n    src: tableHalfRound.url,\n    alt: "Half-round folding table",\n    caption: "Half-round\u00a0",\n    category: "Tables",\n  },\n  {\n    src: tableConference.url,\n    alt: "Long rectangular conference folding table",\n    caption: "Conference\u00a0",\n    category: "Tables",\n  },\n  {\n    src: tableChildrens.url,\n    alt: "Long children's folding table",\n    caption: "Children's",\n    category: "Tables",\n  },\n  {\n    src: imgPlaceSetting,\n    alt: "Elegant place setting with gold flatware and glassware",\n    caption: "Polished place settings down to the last fork",\n    category: "Tableware",\n  },\n  {\n    src: imgTableware,\n    alt: "Close-up of plates, glassware and flatware on a table",\n    caption: "Plates, glassware and serving pieces",\n    category: "Tableware",\n  },\n  {\n    src: imgDancing,\n    alt: "Guests dancing on a wooden dance floor under string lights",\n    caption: "Dance floor in full swing",\n    category: "Dance Floors",\n  },\n  {\n    src: imgDanceFloor,\n    alt: "Portable wooden dance floor with string lights above",\n    caption: "Portable dance floor installed and ready",\n    category: "Dance Floors",\n  },\n  {\n    src: flatGoldHammered.url,\n    alt: "Gold hammered flatware set",\n    caption: "Gold Hammered flatware",\n    category: "Tableware",\n  },\n  {\n    src: flatJasper.url,\n    alt: "Jasper gold flatware set",\n    caption: "Jasper gold flatware",\n    category: "Tableware",\n  },\n  {\n    src: flatAvalon.url,\n    alt: "Avalon stainless flatware set",\n    caption: "Avalon stainless flatware",\n    category: "Tableware",\n  },\n  {\n    src: flatBentley.url,\n    alt: "Bentley silver flatware set",\n    caption: "Bentley silver flatware",\n    category: "Tableware",\n  },\n  {\n    src: flatBlackGold.url,\n    alt: "Black and gold Stiletto flatware set",\n    caption: "Black & Gold Stiletto flatware",\n    category: "Tableware",\n  },\n  {\n    src: flatBlackSilver.url,\n    alt: "Black and silver Stiletto flatware set",\n    caption: "Black & Silver Stiletto flatware",\n    category: "Tableware",\n  },\n  {\n    src: flatCroydon.url,\n    alt: "Croydon flatware set",\n    caption: "Croydon flatware",\n    category: "Tableware",\n  },\n  {\n    src: flatEmpire.url,\n    alt: "Empire stainless flatware set",\n    caption: "Empire stainless flatware",\n    category: "Tableware",\n  },\n  {\n    src: flatFan.url,\n    alt: "Fan stainless flatware set",\n    caption: "Fan stainless flatware",\n    category: "Tableware",\n  },\n  {\n    src: flatMilano.url,\n    alt: "Milano stainless flatware set",\n    caption: "Milano stainless flatware",\n    category: "Tableware",\n  },\n  {\n    src: flatRattan.url,\n    alt: "Rattan stainless flatware set",\n    caption: "Rattan stainless flatware",\n    category: "Tableware",\n  },\n  {\n    src: flatRegencyGold.url,\n    alt: "Regency gold ornate flatware set",\n    caption: "Regency Gold flatware",\n    category: "Tableware",\n  },\n  {\n    src: flatVenice.url,\n    alt: "Venice stainless flatware set",\n    caption: "Venice stainless flatware",\n    category: "Tableware",\n  },\n  {\n    src: flatBlackMatte.url,\n    alt: "Black matte flatware set",\n    caption: "Black Matte flatware",\n    category: "Tableware",\n  },\n  {\n    src: flatCopper.url,\n    alt: "Copper flatware set",\n    caption: "Copper flatware",\n    category: "Tableware",\n  },\n  {\n    src: flatGoldParker.url,\n    alt: "Gold Parker flatware set",\n    caption: "Gold Parker flatware",\n    category: "Tableware",\n  },\n  {\n    src: flatHammeredStainless.url,\n    alt: "Hammered stainless flatware set",\n    caption: "Hammered Stainless flatware",\n    category: "Tableware",\n  },\n  {\n    src: imgDelivery,\n    alt: "Rental equipment being unloaded from a delivery truck",\n    caption: "Delivery and setup throughout Fairfield County",\n    category: "Delivery & Setup",\n  },\n];\n
+import imgTents from "@/assets/svc-tents.jpg";
+import imgChairs from "@/assets/svc-chairs.jpg";
+import imgTables from "@/assets/svc-tables.jpg";
+import imgLinens from "@/assets/gal-linens.jpg";
+import imgTableware from "@/assets/svc-tableware.jpg";
+import imgDanceFloor from "@/assets/svc-dancefloor.jpg";
+import imgDelivery from "@/assets/svc-delivery.jpg";
+import imgWeddingTent from "@/assets/gal-wedding-tent.jpg";
+import imgBackyard from "@/assets/gal-backyard-party.jpg";
+import imgPlaceSetting from "@/assets/gal-place-setting.jpg";
+import imgDancing from "@/assets/gal-dancing.jpg";
+import flatGoldHammered from "@/assets/131goldhammered-.jpg.asset.json";
+import flatJasper from "@/assets/132-jasperflatwareweb-300x300.jpg.asset.json";
+import flatAvalon from "@/assets/f-avalon-stainless-1-web-300x300.jpg.asset.json";
+import flatBentley from "@/assets/f-bentley-silver-1-web-3-300x288.jpg.asset.json";
+import flatBlackGold from "@/assets/f-black-gold-stiletto-1-web-2-300x300.jpg.asset.json";
+import flatBlackSilver from "@/assets/f-black-silver-stiletto-1-web-2-300x300.jpg.asset.json";
+import flatCroydon from "@/assets/f-croydon-flatware-2-web-300x300.jpg.asset.json";
+import flatEmpire from "@/assets/f-empire-stainless-1-web-300x300.jpg.asset.json";
+import flatFan from "@/assets/f-fan-stainless-1-web-300x300.jpg.asset.json";
+import flatMilano from "@/assets/f-milano-stainless-1-web-2-300x300-2.jpg.asset.json";
+import flatRattan from "@/assets/f-rattan-stainless-1-web-300x300.jpg.asset.json";
+import flatRegencyGold from "@/assets/f-regency-gold-2-web-1-300x300.jpg.asset.json";
+import flatVenice from "@/assets/f-venice-stainless-1-web-1-300x300.jpg.asset.json";
+import flatBlackMatte from "@/assets/flatware-black-matte-1-web-1-1-300x300.jpg.asset.json";
+import flatCopper from "@/assets/flatware-copper-1-web-1-300x300.jpg.asset.json";
+import flatGoldParker from "@/assets/flatware-gold-parker-1-web-1-300x300.jpg.asset.json";
+import flatHammeredStainless from "@/assets/hammered-stainless-silverware-1-web-2-300x300.jpg.asset.json";
+import chairSilverChiavari from "@/assets/chair-Bar1.jpg.asset.json";
+import chairBlackChiavari from "@/assets/chair-Bar3.jpg.asset.json";
+import chairWhiteFolding from "@/assets/chair-pad1.jpg.asset.json";
+import chairBlackFolding from "@/assets/chair-pad2.jpg.asset.json";
+import chairMahoganyFolding from "@/assets/chair-pad3.jpg.asset.json";
+import chairNaturalFolding from "@/assets/chair-pad4.jpg.asset.json";
+import tableBanquet from "@/assets/table-banquet.png.asset.json";
+import tableCocktail from "@/assets/table-cocktail.png.asset.json";
+import tableRound from "@/assets/table-round.png.asset.json";
+import tableHalfRound from "@/assets/table-half-round.png.asset.json";
+import tableConference from "@/assets/table-conference.png.asset.json";
+import tableChildrens from "@/assets/table-childrens.png.asset.json";
+
+export type GalleryCategory =
+  | "Tents"
+  | "Tables"
+  | "Chairs"
+  | "Tableware"
+  | "Dance Floors"
+  | "Delivery & Setup";
+
+export type GalleryPhoto = {
+  src: string;
+  alt: string;
+  caption: string;
+  category: GalleryCategory;
+  link?: string;
+};
+
+export const galleryCategories: GalleryCategory[] = [
+  "Tents",
+  "Tables",
+  "Chairs",
+  "Tableware",
+  "Dance Floors",
+  "Delivery & Setup",
+];
+
+export const galleryPhotos: GalleryPhoto[] = [
+  {
+    src: imgWeddingTent,
+    alt: "Wedding reception under a white pole tent lit with string lights",
+    caption: "Tented wedding reception in Stamford",
+    category: "Tents",
+  },
+  {
+    src: imgTents,
+    alt: "White event tent set up on a green lawn",
+    caption: "Frame tent ready for an afternoon celebration",
+    category: "Tents",
+  },
+  {
+    src: imgBackyard,
+    alt: "Backyard birthday party with folding tables, colorful linens and balloons",
+    caption: "Backyard birthday with tables, chairs and a canopy",
+    category: "Tents",
+  },
+  {
+    src: imgChairs,
+    alt: "Rows of gold Chiavari chairs at an event",
+    caption: "Chiavari chairs lined up for the ceremony",
+    category: "Chairs",
+  },
+  {
+    src: chairSilverChiavari.url,
+    alt: "Silver Chiavari chair with elegant spindle back",
+    caption: "White Chiavari classic ballroom\u00a0",
+    category: "Chairs",
+  },
+  {
+    src: chairBlackChiavari.url,
+    alt: "Black Chiavari chair with elegant spindle back",
+    caption: "Black Chiavari classic ballroom",
+    category: "Chairs",
+  },
+  {
+    src: chairWhiteFolding.url,
+    alt: "White resin padded folding chair",
+    caption: "White padded folding chair",
+    category: "Chairs",
+  },
+  {
+    src: chairBlackFolding.url,
+    alt: "Black resin padded folding chair",
+    caption: "Black padded folding chair",
+    category: "Chairs",
+  },
+  {
+    src: chairMahoganyFolding.url,
+    alt: "Mahogany wood padded folding chair",
+    caption: "Mahogany padded folding chair",
+    category: "Chairs",
+  },
+  {
+    src: chairNaturalFolding.url,
+    alt: "Natural wood padded folding chair",
+    caption: "Natural padded folding chair",
+    category: "Chairs",
+  },
+  {
+    src: imgLinens,
+    alt: "Round banquet table with elegant linens",
+    caption: "Linens of all colors",
+    category: "Tables",
+    link: "https://fabric-collection.com/",
+  },
+  {
+    src: imgTables,
+    alt: "Round banquet tables dressed with white linens",
+    caption: "Round banquet tables with crisp linens",
+    category: "Tables",
+  },
+  {
+    src: tableBanquet.url,
+    alt: "Rectangular banquet folding table",
+    caption: "Banquet   Size:  4'x30'' 6'x24'' 6'x30'' 6'x36'' 6'x42''                                                8'x24'' 8'x30'' 8'x36'' 8'x42''   ",
+    category: "Tables",
+  },
+  {
+    src: tableRound.url,
+    alt: "Round wooden table tops in multiple sizes",
+    caption: "Round\u00a0 \u00a0Size: 30'' 36'' 42'' 48'' 54'' 60'' 66'' 72''",
+    category: "Tables",
+  },
+  {
+    src: tableCocktail.url,
+    alt: "Cocktail tables with round tops",
+    caption: "Cocktail\u00a0
+Size: 24'' 30'' 36''",
+    category: "Tables",
+  },
+  {
+    src: tableHalfRound.url,
+    alt: "Half-round folding table",
+    caption: "Half-round\u00a0",
+    category: "Tables",
+  },
+  {
+    src: tableConference.url,
+    alt: "Long rectangular conference folding table",
+    caption: "Conference\u00a0",
+    category: "Tables",
+  },
+  {
+    src: tableChildrens.url,
+    alt: "Long children's folding table",
+    caption: "Children's",
+    category: "Tables",
+  },
+  {
+    src: imgPlaceSetting,
+    alt: "Elegant place setting with gold flatware and glassware",
+    caption: "Polished place settings down to the last fork",
+    category: "Tableware",
+  },
+  {
+    src: imgTableware,
+    alt: "Close-up of plates, glassware and flatware on a table",
+    caption: "Plates, glassware and serving pieces",
+    category: "Tableware",
+  },
+  {
+    src: imgDancing,
+    alt: "Guests dancing on a wooden dance floor under string lights",
+    caption: "Dance floor in full swing",
+    category: "Dance Floors",
+  },
+  {
+    src: imgDanceFloor,
+    alt: "Portable wooden dance floor with string lights above",
+    caption: "Portable dance floor installed and ready",
+    category: "Dance Floors",
+  },
+  {
+    src: flatGoldHammered.url,
+    alt: "Gold hammered flatware set",
+    caption: "Gold Hammered flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatJasper.url,
+    alt: "Jasper gold flatware set",
+    caption: "Jasper gold flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatAvalon.url,
+    alt: "Avalon stainless flatware set",
+    caption: "Avalon stainless flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatBentley.url,
+    alt: "Bentley silver flatware set",
+    caption: "Bentley silver flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatBlackGold.url,
+    alt: "Black and gold Stiletto flatware set",
+    caption: "Black & Gold Stiletto flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatBlackSilver.url,
+    alt: "Black and silver Stiletto flatware set",
+    caption: "Black & Silver Stiletto flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatCroydon.url,
+    alt: "Croydon flatware set",
+    caption: "Croydon flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatEmpire.url,
+    alt: "Empire stainless flatware set",
+    caption: "Empire stainless flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatFan.url,
+    alt: "Fan stainless flatware set",
+    caption: "Fan stainless flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatMilano.url,
+    alt: "Milano stainless flatware set",
+    caption: "Milano stainless flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatRattan.url,
+    alt: "Rattan stainless flatware set",
+    caption: "Rattan stainless flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatRegencyGold.url,
+    alt: "Regency gold ornate flatware set",
+    caption: "Regency Gold flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatVenice.url,
+    alt: "Venice stainless flatware set",
+    caption: "Venice stainless flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatBlackMatte.url,
+    alt: "Black matte flatware set",
+    caption: "Black Matte flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatCopper.url,
+    alt: "Copper flatware set",
+    caption: "Copper flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatGoldParker.url,
+    alt: "Gold Parker flatware set",
+    caption: "Gold Parker flatware",
+    category: "Tableware",
+  },
+  {
+    src: flatHammeredStainless.url,
+    alt: "Hammered stainless flatware set",
+    caption: "Hammered Stainless flatware",
+    category: "Tableware",
+  },
+  {
+    src: imgDelivery,
+    alt: "Rental equipment being unloaded from a delivery truck",
+    caption: "Delivery and setup throughout Fairfield County",
+    category: "Delivery & Setup",
+  },
+];
