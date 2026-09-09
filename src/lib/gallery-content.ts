@@ -141,7 +141,7 @@ export const galleryPhotos: GalleryPhoto[] = [
   {
     src: tableBanquet.url,
     alt: "Rectangular banquet folding table",
-    caption: "Banquet\u00a0\u00a0\nSize:\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a04x30\u00a0 \u00a0 \u00a0 6x24\u00a0\n\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 6x30\u00a0\n\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 6x36\n\u00a0\u00a0",
+    caption: "Banquet\n\nSize:         4x30''     6'x24''     8'x24''\n                      6'x30''     8'x30''\n                      6'x36''     8'x36''  \n                      6'x42''     8'x42''       ",
     category: "Tables",
   },
   {
@@ -171,7 +171,7 @@ export const galleryPhotos: GalleryPhoto[] = [
   {
     src: tableChildrens.url,
     alt: "Long children's folding table",
-    caption: "Children's",
+    caption: "Children's\n\n",
     category: "Tables",
   },
   {
