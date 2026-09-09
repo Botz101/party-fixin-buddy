@@ -32,6 +32,12 @@ import chairWhiteFolding from "@/assets/chair-pad1.jpg.asset.json";
 import chairBlackFolding from "@/assets/chair-pad2.jpg.asset.json";
 import chairMahoganyFolding from "@/assets/chair-pad3.jpg.asset.json";
 import chairNaturalFolding from "@/assets/chair-pad4.jpg.asset.json";
+import tableBanquet from "@/assets/table-banquet.png.asset.json";
+import tableCocktail from "@/assets/table-cocktail.png.asset.json";
+import tableRound from "@/assets/table-round.png.asset.json";
+import tableHalfRound from "@/assets/table-half-round.png.asset.json";
+import tableConference from "@/assets/table-conference.png.asset.json";
+import tableChildrens from "@/assets/table-childrens.png.asset.json";
 
 export type GalleryCategory =
   | "Tents"
@@ -130,6 +136,42 @@ export const galleryPhotos: GalleryPhoto[] = [
     src: imgTables,
     alt: "Round banquet tables dressed with white linens",
     caption: "Round banquet tables with crisp linens",
+    category: "Tables",
+  },
+  {
+    src: tableBanquet.url,
+    alt: "Rectangular banquet folding table",
+    caption: "Banquet table",
+    category: "Tables",
+  },
+  {
+    src: tableRound.url,
+    alt: "Round wooden table tops in multiple sizes",
+    caption: "Round tables in various sizes",
+    category: "Tables",
+  },
+  {
+    src: tableCocktail.url,
+    alt: "Cocktail tables with round tops",
+    caption: "Cocktail tables",
+    category: "Tables",
+  },
+  {
+    src: tableHalfRound.url,
+    alt: "Half-round folding table",
+    caption: "Half-round table",
+    category: "Tables",
+  },
+  {
+    src: tableConference.url,
+    alt: "Long rectangular conference folding table",
+    caption: "Conference table",
+    category: "Tables",
+  },
+  {
+    src: tableChildrens.url,
+    alt: "Long children's folding table",
+    caption: "Children's table",
     category: "Tables",
   },
   {
