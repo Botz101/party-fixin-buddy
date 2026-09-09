@@ -35,7 +35,7 @@ import chairNaturalFolding from "@/assets/chair-pad4.jpg.asset.json";
 import tableBanquet from "@/assets/table-banquet.png.asset.json";
 import tableCocktail from "@/assets/table-cocktail.png.asset.json";
 import tableRound from "@/assets/table-round.png.asset.json";
-import tableHalfRound from "@/assets/table-half-round.png.asset.json";
+import tableHalfRound from "@/assets/table-half-round-new.jpg.asset.json";
 import tableConference from "@/assets/table-conference.png.asset.json";
 import tableChildrens from "@/assets/table-childrens.png.asset.json";
 
@@ -158,7 +158,7 @@ export const galleryPhotos: GalleryPhoto[] = [
   },
   {
     src: tableHalfRound.url,
-    alt: "Half-round folding table",
+    alt: "Nested half-round wooden folding tables in multiple sizes",
     caption: "Half-round\u00a0 Size: 42''; 48''; 60''; 72''; 84''",
     category: "Tables",
   },
