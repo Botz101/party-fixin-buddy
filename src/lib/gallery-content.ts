@@ -159,7 +159,7 @@ export const galleryPhotos: GalleryPhoto[] = [
   {
     src: tableHalfRound.url,
     alt: "Half-round folding table",
-    caption: "Half-round\u00a0",
+    caption: "Half-round\u00a0 Size: 60'' 72''",
     category: "Tables",
   },
   {
