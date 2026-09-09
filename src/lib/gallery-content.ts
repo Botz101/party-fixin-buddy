@@ -141,7 +141,7 @@ export const galleryPhotos: GalleryPhoto[] = [
   {
     src: tableBanquet.url,
     alt: "Rectangular banquet folding table",
-    caption: "Banquet\u00a0\nSize: 4x3 6x24 6x30 6x36 6x42 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a08x24 8x30 8x36 8x42",
+    caption: "Banquet\u00a0\u00a0\nSize:\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a04x30\u00a0 \u00a0 \u00a0 6x24\u00a0\n\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 6x30\u00a0\n\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 6x36\n\u00a0\u00a0",
     category: "Tables",
   },
   {
@@ -153,7 +153,7 @@ export const galleryPhotos: GalleryPhoto[] = [
   {
     src: tableCocktail.url,
     alt: "Cocktail tables with round tops",
-    caption: "Cocktail\nSize: 24'' 30'' 36''",
+    caption: "Cocktail\u00a0\nSize: 24'' 30'' 36''",
     category: "Tables",
   },
   {
