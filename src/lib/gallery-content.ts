@@ -171,7 +171,7 @@ export const galleryPhotos: GalleryPhoto[] = [
   {
     src: tableChildrens.url,
     alt: "Long children's folding table",
-    caption: "Children's",
+    caption: "Children's\u00a0 Size: 6'x30''",
     category: "Tables",
   },
   {
