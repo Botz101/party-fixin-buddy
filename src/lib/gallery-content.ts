@@ -158,7 +158,7 @@ export const galleryPhotos: GalleryPhoto[] = [
   },
   {
     src: tableHalfRound.url,
-    alt: "Half-round folding table",
+    alt: "Nested half-round wooden folding tables in multiple sizes",
     caption: "Half-round\u00a0 Size: 42''; 48''; 60''; 72''; 84''",
     category: "Tables",
   },
