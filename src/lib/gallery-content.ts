@@ -36,7 +36,6 @@ import chairNaturalFolding from "@/assets/chair-pad4.jpg.asset.json";
 export type GalleryCategory =
   | "Tents"
   | "Tables"
-  | "LINENS"
   | "Chairs"
   | "Tableware"
   | "Dance Floors"
@@ -123,8 +122,8 @@ export const galleryPhotos: GalleryPhoto[] = [
   {
     src: imgLinens,
     alt: "Round banquet table with elegant linens",
-    caption: "Luxury linens of all colors",
-    category: "LINENS",
+    caption: "Linens",
+    category: "Tables",
     link: "https://fabric-collection.com/",
   },
   {
