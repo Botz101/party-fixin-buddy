@@ -141,7 +141,7 @@ export const galleryPhotos: GalleryPhoto[] = [
   {
     src: tableBanquet.url,
     alt: "Rectangular banquet folding table",
-    caption: "Banquet\u00a0\u00a0\nSize:\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a04x30\u00a0 \u00a0 \u00a0 6x24\u00a0\n\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 6x30\u00a0\n\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 6x36\n\u00a0\u00a0",
+    caption: "Banquet Size:        4x30''    6x24''    8x24''                      6x30''    8x30''                     6x36''    8x36''                       6x42''    8x42''     ",
     category: "Tables",
   },
   {
