@@ -139,6 +139,42 @@ export const galleryPhotos: GalleryPhoto[] = [
     category: "Tables",
   },
   {
+    src: tableBanquet.url,
+    alt: "Rectangular banquet folding table",
+    caption: "Banquet table",
+    category: "Tables",
+  },
+  {
+    src: tableRound.url,
+    alt: "Round wooden table tops in multiple sizes",
+    caption: "Round tables in various sizes",
+    category: "Tables",
+  },
+  {
+    src: tableCocktail.url,
+    alt: "Cocktail tables with round tops",
+    caption: "Cocktail tables",
+    category: "Tables",
+  },
+  {
+    src: tableHalfRound.url,
+    alt: "Half-round folding table",
+    caption: "Half-round table",
+    category: "Tables",
+  },
+  {
+    src: tableConference.url,
+    alt: "Long rectangular conference folding table",
+    caption: "Conference table",
+    category: "Tables",
+  },
+  {
+    src: tableChildrens.url,
+    alt: "Long children's folding table",
+    caption: "Children's table",
+    category: "Tables",
+  },
+  {
     src: imgPlaceSetting,
     alt: "Elegant place setting with gold flatware and glassware",
     caption: "Polished place settings down to the last fork",
