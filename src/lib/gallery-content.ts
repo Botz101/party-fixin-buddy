@@ -86,37 +86,37 @@ export const galleryPhotos: GalleryPhoto[] = [
   {
     src: chairSilverChiavari.url,
     alt: "Silver Chiavari chair with elegant spindle back",
-    caption: "Silver Chiavari chair — a classic ballroom look",
+    caption: "Silver Chiavari classic ballroom\u00a0",
     category: "Chairs",
   },
   {
     src: chairBlackChiavari.url,
     alt: "Black Chiavari chair with elegant spindle back",
-    caption: "Black Chiavari chair — sleek and formal",
+    caption: "Black Chiavari classic ballroom",
     category: "Chairs",
   },
   {
     src: chairWhiteFolding.url,
     alt: "White resin padded folding chair",
-    caption: "White padded folding chair — bright and comfortable",
+    caption: "White padded folding chair",
     category: "Chairs",
   },
   {
     src: chairBlackFolding.url,
     alt: "Black resin padded folding chair",
-    caption: "Black padded folding chair — clean and modern",
+    caption: "Black padded folding chair",
     category: "Chairs",
   },
   {
     src: chairMahoganyFolding.url,
     alt: "Mahogany wood padded folding chair",
-    caption: "Mahogany wood folding chair with padded seat",
+    caption: "Mahogany padded folding chair",
     category: "Chairs",
   },
   {
     src: chairNaturalFolding.url,
     alt: "Natural wood padded folding chair",
-    caption: "Natural wood folding chair with padded seat",
+    caption: "Natural padded folding chair",
     category: "Chairs",
   },
   {
