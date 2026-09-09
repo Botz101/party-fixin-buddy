@@ -36,7 +36,7 @@ import tableBanquet from "@/assets/table-banquet.png.asset.json";
 import tableCocktail from "@/assets/table-cocktail.png.asset.json";
 import tableRound from "@/assets/table-round.png.asset.json";
 import tableHalfRound from "@/assets/table-half-round-new.jpg.asset.json";
-import tableConference from "@/assets/table-conference.png.asset.json";
+import tableConference from "@/assets/table-conference-new.jpg.asset.json";
 import tableChildrens from "@/assets/table-childrens.png.asset.json";
 
 export type GalleryCategory =
@@ -164,7 +164,7 @@ export const galleryPhotos: GalleryPhoto[] = [
   },
   {
     src: tableConference.url,
-    alt: "Long rectangular conference folding table",
+    alt: "Long rectangular conference folding table with light wood top",
     caption: "Conference\u00a0 Size: 6'x18''; 8'x18''",
     category: "Tables",
   },
