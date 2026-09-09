@@ -86,7 +86,7 @@ export const galleryPhotos: GalleryPhoto[] = [
   {
     src: chairSilverChiavari.url,
     alt: "Silver Chiavari chair with elegant spindle back",
-    caption: "Silver Chiavari classic ballroom\u00a0",
+    caption: "White Chiavari classic ballroom\u00a0",
     category: "Chairs",
   },
   {
