@@ -32,6 +32,8 @@ import chairWhiteFolding from "@/assets/chair-pad1-fixed.jpg.asset.json";
 import chairBlackFolding from "@/assets/chair-pad2.jpg.asset.json";
 import chairMahoganyFolding from "@/assets/chair-pad3.jpg.asset.json";
 import chairNaturalFolding from "@/assets/chair-pad4.jpg.asset.json";
+import chairSamsonite from "@/assets/chair-samsonite.jpg.asset.json";
+import chairChildrensChiavari from "@/assets/chair-childrens-chiavari.jpg.asset.json";
 import tableBanquet from "@/assets/table-banquet.png.asset.json";
 import tableCocktail from "@/assets/table-cocktail.png.asset.json";
 import tableRound from "@/assets/table-round.png.asset.json";
@@ -123,6 +125,18 @@ export const galleryPhotos: GalleryPhoto[] = [
     src: chairNaturalFolding.url,
     alt: "Natural wood padded folding chair",
     caption: "Natural padded folding chair",
+    category: "Chairs",
+  },
+  {
+    src: chairSamsonite.url,
+    alt: "White plastic Samsonite folding chair",
+    caption: "White Samsonite folding chair",
+    category: "Chairs",
+  },
+  {
+    src: chairChildrensChiavari.url,
+    alt: "Children's white Chiavari ballroom chair",
+    caption: "Children's white Chiavari ballroom chair",
     category: "Chairs",
   },
   {
