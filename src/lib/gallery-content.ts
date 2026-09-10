@@ -28,7 +28,7 @@ import flatGoldParker from "@/assets/flatware-gold-parker-1-web-1-300x300.jpg.as
 import flatHammeredStainless from "@/assets/hammered-stainless-silverware-1-web-2-300x300.jpg.asset.json";
 import chairSilverChiavari from "@/assets/chair-Bar1.jpg.asset.json";
 import chairBlackChiavari from "@/assets/chair-Bar3.jpg.asset.json";
-import chairWhiteFolding from "@/assets/chair-pad1-new.jpg.asset.json";
+import chairWhiteFolding from "@/assets/chair-pad1-fixed.jpg.asset.json";
 import chairBlackFolding from "@/assets/chair-pad2.jpg.asset.json";
 import chairMahoganyFolding from "@/assets/chair-pad3.jpg.asset.json";
 import chairNaturalFolding from "@/assets/chair-pad4.jpg.asset.json";
