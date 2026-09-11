@@ -173,6 +173,20 @@ function GalleryPage() {
                 <p className="mt-1 whitespace-pre-line text-sm text-foreground/80">
                   {photo.caption}
                 </p>
+                {photo.sizeColumns && (
+                  <div className="mt-2 grid grid-cols-3 gap-2 text-xs text-foreground/70">
+                    {photo.sizeColumns.map((col) => (
+                      <div key={col.label}>
+                        <span className="font-semibold text-primary">{col.label}</span>
+                        <ul className="mt-1 space-y-0.5">
+                          {col.sizes.map((size) => (
+                            <li key={size}>{size}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                )}
                 {photo.link && (
                   <a
                     href={photo.link}
@@ -240,6 +254,20 @@ function GalleryPage() {
             />
             <figcaption className="mt-4 text-center text-sm text-primary-foreground/90">
               {active.caption}
+              {active.sizeColumns && (
+                <div className="mt-2 flex justify-center gap-6 text-xs">
+                  {active.sizeColumns.map((col) => (
+                    <div key={col.label}>
+                      <span className="font-semibold">{col.label}</span>
+                      <ul className="mt-1 space-y-0.5">
+                        {col.sizes.map((size) => (
+                          <li key={size}>{size}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              )}
             </figcaption>
           </figure>
         </div>
