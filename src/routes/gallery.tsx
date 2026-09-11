@@ -254,6 +254,20 @@ function GalleryPage() {
             />
             <figcaption className="mt-4 text-center text-sm text-primary-foreground/90">
               {active.caption}
+              {active.sizeColumns && (
+                <div className="mt-2 flex justify-center gap-6 text-xs">
+                  {active.sizeColumns.map((col) => (
+                    <div key={col.label}>
+                      <span className="font-semibold">{col.label}</span>
+                      <ul className="mt-1 space-y-0.5">
+                        {col.sizes.map((size) => (
+                          <li key={size}>{size}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              )}
             </figcaption>
           </figure>
         </div>
