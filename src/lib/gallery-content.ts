@@ -155,37 +155,37 @@ export const galleryPhotos: GalleryPhoto[] = [
   {
     src: tableBanquet.url,
     alt: "Rectangular banquet folding table",
-    caption: "Banquet   \n\n",
+    caption: "Banquet\nSize: 4'x30''; 6'x24''; 8'x24''; 6'x30''; 8'x30''; 6'x36''; 8'x36''; 6'x42''; 8'x42''",
     category: "Tables",
   },
   {
     src: tableRound.url,
     alt: "Round wooden table tops in multiple sizes",
-    caption: "Round\u00a0 \u00a0Size: 30''; 36''; 42''; 48''; 54''; 60''; 66''; 72'';84''",
+    caption: "Round\nSize: 30''; 36''; 42''; 48''; 54''; 60''; 66''; 72''; 84''",
     category: "Tables",
   },
   {
     src: tableCocktail.url,
     alt: "Cocktail tables with round tops",
-    caption: "Cocktail\u00a0 Size: 24''; 30''; 36''",
+    caption: "Cocktail\nSize: 24''; 30''; 36''",
     category: "Tables",
   },
   {
     src: tableHalfRound.url,
     alt: "Nested half-round wooden folding tables in multiple sizes",
-    caption: "Half-round\u00a0 Size: 42''; 48''; 60''; 72''; 84''",
+    caption: "Half-round\nSize: 42''; 48''; 60''; 72''; 84''",
     category: "Tables",
   },
   {
     src: tableConference.url,
     alt: "Long rectangular conference folding table with light wood top",
-    caption: "Conference\u00a0 Size: 6'x18''; 8'x18''",
+    caption: "Conference\nSize: 6'x18''; 8'x18''",
     category: "Tables",
   },
   {
     src: tableChildrens.url,
     alt: "Long children's folding table",
-    caption: "Children's\u00a0 Size: 6'x30''",
+    caption: "Children's\nSize: 6'x30''",
     category: "Tables",
   },
   {
