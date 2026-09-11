@@ -55,6 +55,7 @@ export type GalleryPhoto = {
   caption: string;
   category: GalleryCategory;
   link?: string;
+  sizeColumns?: { label: string; sizes: string[] }[];
 };
 
 export const galleryCategories: GalleryCategory[] = [
