@@ -159,9 +159,9 @@ export const galleryPhotos: GalleryPhoto[] = [
     caption: "Banquet",
     category: "Tables",
     sizeColumns: [
-      { label: "4'", sizes: ["30''"] },
-      { label: "6'", sizes: ["24''", "30''", "36''", "42''"] },
-      { label: "8'", sizes: ["24''", "30''", "36''", "42''"] },
+      { label: "4'", sizes: ["30'' x 4'"] },
+      { label: "6'", sizes: ["24'' x 6'", "30'' x 6'", "36'' x 6'", "42'' x 6'"] },
+      { label: "8'", sizes: ["24'' x 8'", "30'' x 8'", "36'' x 8'", "42'' x 8'"] },
     ],
   },
   {
