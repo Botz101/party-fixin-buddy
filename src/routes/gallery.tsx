@@ -170,7 +170,7 @@ function GalleryPage() {
                 <p className="text-xs font-medium uppercase tracking-wide text-primary">
                   {photo.category}
                 </p>
-                <p className="mt-1 text-sm text-foreground/80">
+                <p className="mt-1 whitespace-pre-line text-sm text-foreground/80">
                   {photo.caption}
                 </p>
                 {photo.link && (
