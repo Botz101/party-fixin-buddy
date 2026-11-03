@@ -3,6 +3,8 @@ import imgTables from "@/assets/svc-tables.jpg";
 import imgLinens from "@/assets/gal-linens.jpg";
 import imgDanceFloor from "@/assets/svc-dancefloor.jpg";
 import imgDelivery from "@/assets/svc-delivery.jpg";
+import imgPlaceSetting from "@/assets/gal-place-setting.jpg";
+import imgDancing from "@/assets/gal-dancing.jpg";
 import imgTableware from "@/assets/svc-tableware.jpg";
 import tent10x10 from "@/assets/tent-10x10.jpg.asset.json";
 import tent20x30 from "@/assets/tent-20x30.jpg.asset.json";
