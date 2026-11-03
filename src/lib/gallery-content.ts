@@ -29,6 +29,9 @@ import flatBlackMatte from "@/assets/flatware-black-matte-1-web-1-1-300x300.jpg.
 import flatCopper from "@/assets/flatware-copper-1-web-1-300x300.jpg.asset.json";
 import flatGoldParker from "@/assets/flatware-gold-parker-1-web-1-300x300.jpg.asset.json";
 import flatHammeredStainless from "@/assets/hammered-stainless-silverware-1-web-2-300x300.jpg.asset.json";
+import chairGoldChiavari from "@/assets/chair-gold-chiavari.png.asset.json";
+import chairMahoganyChiavari from "@/assets/chair-mahogany-chiavari.png.asset.json";
+import chairChiavariBallroom from "@/assets/chiavari-classic-ballroom.png.asset.json";
 import chairSilverChiavari from "@/assets/chair-Bar1.jpg.asset.json";
 import chairBlackChiavari from "@/assets/chair-Bar3.jpg.asset.json";
 import chairWhiteFolding from "@/assets/chair-pad1-fixed.jpg.asset.json";
@@ -123,6 +126,24 @@ export const galleryPhotos: GalleryPhoto[] = [
     src: chairBlackChiavari.url,
     alt: "Black Chiavari chair with elegant spindle back",
     caption: "Black Chiavari classic ballroom",
+    category: "Chairs",
+  },
+  {
+    src: chairGoldChiavari.url,
+    alt: "Gold Chiavari chair with elegant spindle back",
+    caption: "Gold Chiavari classic ballroom",
+    category: "Chairs",
+  },
+  {
+    src: chairMahoganyChiavari.url,
+    alt: "Mahogany Chiavari chair with elegant spindle back",
+    caption: "Mahogany Chiavari classic ballroom",
+    category: "Chairs",
+  },
+  {
+    src: chairChiavariBallroom.url,
+    alt: "Chiavari ballroom chairs in gold, black, white, mahogany and silver",
+    caption: "Chiavari classic ballroom",
     category: "Chairs",
   },
   {
