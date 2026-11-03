@@ -67,21 +67,21 @@ export const galleryCategories: GalleryCategory[] = [
 
 export const galleryPhotos: GalleryPhoto[] = [
   {
-    src: imgWeddingTent,
-    alt: "Wedding reception under a white pole tent lit with string lights",
-    caption: "Tented wedding reception in Stamford",
+    src: tent10x10.url,
+    alt: "White 10x10 pop-up canopy tent set up on a lawn",
+    caption: "Canopy\nSize: 10'x10''",
     category: "Tents",
   },
   {
-    src: imgTents,
-    alt: "White event tent set up on a green lawn",
-    caption: "Frame tent ready for an afternoon celebration",
+    src: tent20x30.url,
+    alt: "White 20x30 frame tent over a dance floor",
+    caption: "Frame tent\nSize: 20'x30''",
     category: "Tents",
   },
   {
-    src: imgBackyard,
-    alt: "Backyard birthday party with folding tables, colorful linens and balloons",
-    caption: "Backyard birthday with tables, chairs and a canopy",
+    src: tent20x40.url,
+    alt: "White 20x40 frame tent set with tables and chairs",
+    caption: "Frame tent\nSize: 20'x40''",
     category: "Tents",
   },
   {
