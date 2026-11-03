@@ -1,14 +1,14 @@
-import imgTents from "@/assets/svc-tents.jpg";
 import imgChairs from "@/assets/svc-chairs.jpg";
 import imgTables from "@/assets/svc-tables.jpg";
 import imgLinens from "@/assets/gal-linens.jpg";
-import imgTableware from "@/assets/svc-tableware.jpg";
 import imgDanceFloor from "@/assets/svc-dancefloor.jpg";
 import imgDelivery from "@/assets/svc-delivery.jpg";
-import imgWeddingTent from "@/assets/gal-wedding-tent.jpg";
-import imgBackyard from "@/assets/gal-backyard-party.jpg";
 import imgPlaceSetting from "@/assets/gal-place-setting.jpg";
 import imgDancing from "@/assets/gal-dancing.jpg";
+import imgTableware from "@/assets/svc-tableware.jpg";
+import tent10x10 from "@/assets/tent-10x10.jpg.asset.json";
+import tent20x30 from "@/assets/tent-20x30.jpg.asset.json";
+import tent20x40 from "@/assets/tent-20x40.jpg.asset.json";
 import flatGoldHammered from "@/assets/131goldhammered-.jpg.asset.json";
 import flatJasper from "@/assets/132-jasperflatwareweb-300x300.jpg.asset.json";
 import flatAvalon from "@/assets/f-avalon-stainless-1-web-300x300.jpg.asset.json";
@@ -69,21 +69,21 @@ export const galleryCategories: GalleryCategory[] = [
 
 export const galleryPhotos: GalleryPhoto[] = [
   {
-    src: imgWeddingTent,
-    alt: "Wedding reception under a white pole tent lit with string lights",
-    caption: "Tented wedding reception in Stamford",
+    src: tent10x10.url,
+    alt: "White 10x10 pop-up canopy tent set up on a lawn",
+    caption: "Canopy\nSize: 10'x10''",
     category: "Tents",
   },
   {
-    src: imgTents,
-    alt: "White event tent set up on a green lawn",
-    caption: "Frame tent ready for an afternoon celebration",
+    src: tent20x30.url,
+    alt: "White 20x30 frame tent over a dance floor",
+    caption: "Frame tent\nSize: 20'x30''",
     category: "Tents",
   },
   {
-    src: imgBackyard,
-    alt: "Backyard birthday party with folding tables, colorful linens and balloons",
-    caption: "Backyard birthday with tables, chairs and a canopy",
+    src: tent20x40.url,
+    alt: "White 20x40 frame tent set with tables and chairs",
+    caption: "Frame tent\nSize: 20'x40''",
     category: "Tents",
   },
   {
