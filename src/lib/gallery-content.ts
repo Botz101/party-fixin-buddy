@@ -1,5 +1,6 @@
+import imgChairs from "@/assets/svc-chairs.jpg";
+import imgTables from "@/assets/svc-tables.jpg";
 import imgLinens from "@/assets/gal-linens.jpg";
-import imgTableware from "@/assets/svc-tableware.jpg";
 import imgDanceFloor from "@/assets/svc-dancefloor.jpg";
 import imgDelivery from "@/assets/svc-delivery.jpg";
 import imgPlaceSetting from "@/assets/gal-place-setting.jpg";
