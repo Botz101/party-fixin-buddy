@@ -177,12 +177,12 @@ export const galleryPhotos: GalleryPhoto[] = [
   {
     src: tableBanquet.url,
     alt: "Rectangular banquet folding table",
-    caption: "Banquet",
+    caption: "Rectangular",
     category: "Tables",
     sizeColumns: [
       { label: "4'", sizes: ["4'x30''"] },
       { label: "6'", sizes: ["6'x24''", "6'x30''", "6'x36''", "6'x42''"] },
-      { label: "8'", sizes: ["8'x24''", "8'x30''", "8'x36''", "8'x42''"] },
+      { label: "8'", sizes: ["8'x18''", "8'x24''", "8'x30''", "8'x36''", "8'x42''"] },
     ],
   },
   {
