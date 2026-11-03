@@ -2,6 +2,9 @@ import imgChairs from "@/assets/svc-chairs.jpg";
 import imgTables from "@/assets/svc-tables.jpg";
 import imgLinens from "@/assets/gal-linens.jpg";
 import imgDanceFloor from "@/assets/svc-dancefloor.jpg";
+import imgTents from "@/assets/svc-tents.jpg";
+import imgWeddingTent from "@/assets/gal-wedding-tent.jpg";
+import imgBackyard from "@/assets/gal-backyard-party.jpg";
 import imgDelivery from "@/assets/svc-delivery.jpg";
 import imgPlaceSetting from "@/assets/gal-place-setting.jpg";
 import imgDancing from "@/assets/gal-dancing.jpg";
@@ -84,6 +87,24 @@ export const galleryPhotos: GalleryPhoto[] = [
     src: tent20x40.url,
     alt: "White 20x40 frame tent set with tables and chairs",
     caption: "Frame tent\nSize: 20'x40''",
+    category: "Tents",
+  },
+  {
+    src: imgWeddingTent,
+    alt: "Wedding reception under a white pole tent lit with string lights",
+    caption: "Tented wedding reception in Stamford",
+    category: "Tents",
+  },
+  {
+    src: imgTents,
+    alt: "White event tent set up on a green lawn",
+    caption: "Frame tent ready for an afternoon celebration",
+    category: "Tents",
+  },
+  {
+    src: imgBackyard,
+    alt: "Backyard birthday party with folding tables, colorful linens and balloons",
+    caption: "Backyard birthday with tables, chairs and a canopy",
     category: "Tents",
   },
   {
