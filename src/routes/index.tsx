@@ -144,7 +144,7 @@ function Index() {
               <span>4.3 rating on Google Reviews</span>
             </div>
             <h1 className="text-4xl font-bold leading-tight tracking-tight text-navy sm:text-5xl lg:text-6xl">
-              Celebrations Done Beautifully in Westchester County, NY
+              Celebrations Done Beautifully Fairfield in Westchester County, NY
             </h1>
             <p className="mt-6 text-lg text-foreground/80 sm:text-xl">
               Peter's Party Fixins rents tents, tables, chairs, linens, and more
