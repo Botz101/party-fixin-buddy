@@ -12,6 +12,7 @@ import imgTableware from "@/assets/svc-tableware.jpg";
 import tent10x10 from "@/assets/tent-10x10.jpg.asset.json";
 import tent20x30 from "@/assets/tent-20x30.jpg.asset.json";
 import tent20x40 from "@/assets/tent-20x40.jpg.asset.json";
+import tent20x20 from "@/assets/tent-20x20.jpg.asset.json";
 import flatGoldHammered from "@/assets/131goldhammered-.jpg.asset.json";
 import flatJasper from "@/assets/132-jasperflatwareweb-300x300.jpg.asset.json";
 import flatAvalon from "@/assets/f-avalon-stainless-1-web-300x300.jpg.asset.json";
@@ -90,6 +91,12 @@ export const galleryPhotos: GalleryPhoto[] = [
     src: tent20x40.url,
     alt: "White 20x40 frame tent set with tables and chairs",
     caption: "Frame tent\nSize: 20'x40''",
+    category: "Tents",
+  },
+  {
+    src: tent20x20.url,
+    alt: "White 20x20 frame tent set up for an event",
+    caption: "Frame tent\nSize: 20'x20''",
     category: "Tents",
   },
   {
