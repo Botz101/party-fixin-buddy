@@ -29,9 +29,9 @@ import flatBlackMatte from "@/assets/flatware-black-matte-1-web-1-1-300x300.jpg.
 import flatCopper from "@/assets/flatware-copper-1-web-1-300x300.jpg.asset.json";
 import flatGoldParker from "@/assets/flatware-gold-parker-1-web-1-300x300.jpg.asset.json";
 import flatHammeredStainless from "@/assets/hammered-stainless-silverware-1-web-2-300x300.jpg.asset.json";
-import chairGoldChiavari from "@/assets/chair-gold-chiavari.png.asset.json";
-import chairMahoganyChiavari from "@/assets/chair-mahogany-chiavari.png.asset.json";
-import chairChiavariBallroom from "@/assets/chiavari-classic-ballroom.png.asset.json";
+import chairGoldChiavari from "@/assets/chair-gold-chiavari-resized.jpg.asset.json";
+import chairMahoganyChiavari from "@/assets/chair-mahogany-chiavari-resized.jpg.asset.json";
+import chairChiavariBallroom from "@/assets/chiavari-classic-ballroom-resized.jpg.asset.json";
 import chairSilverChiavari from "@/assets/chair-Bar1.jpg.asset.json";
 import chairBlackChiavari from "@/assets/chair-Bar3.jpg.asset.json";
 import chairWhiteFolding from "@/assets/chair-pad1-fixed.jpg.asset.json";
