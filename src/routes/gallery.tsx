@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useCallback, useEffect, useState } from "react";
 import { Phone, X, ChevronLeft, ChevronRight } from "lucide-react";
 
-import logoHeader from "@/assets/logo-header.png.asset.json";
+import logoHeader from "@/assets/logo-header-transparent.png";
 
 import {
   galleryCategories,
