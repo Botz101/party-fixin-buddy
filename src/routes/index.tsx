@@ -170,7 +170,7 @@ function Index() {
             <div className="mt-8 flex flex-wrap items-center gap-6 text-sm text-foreground/70">
               <span className="flex items-center gap-1.5">
                 <MapPin className="h-4 w-4 text-primary" />
-                45 Union treet, Stamford, CT
+                45 Union Street, Stamford, CT
               </span>
               <span className="flex items-center gap-1.5">
                 <Clock className="h-4 w-4 text-primary" />
@@ -413,7 +413,7 @@ function Index() {
                   </div>
                   <div>
                     <p className="font-semibold text-card-foreground">Address</p>
-                    <p className="text-foreground/80">45 Union treet, Stamford, CT 06905</p>
+                    <p className="text-foreground/80">45 Union Street, Stamford, CT 06905</p>
                     <p className="mt-1 text-sm text-primary">Get directions</p>
                   </div>
                 </a>
