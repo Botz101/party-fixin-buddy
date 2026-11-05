@@ -403,7 +403,7 @@ function Index() {
 
               <div className="mt-8 space-y-6">
                 <a
-                  href="https://www.google.com/maps/dir/?api=1&destination=66+Berrian+Rd,+Stamford,+CT+06905"
+                  href="https://www.google.com/maps/dir/?api=1&destination=48+Union+Street,+Stamford,+CT+06905"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-start gap-4 rounded-xl border border-border bg-card/90 p-4 backdrop-blur-sm transition-colors hover:bg-card"
@@ -450,7 +450,7 @@ function Index() {
             <div className="overflow-hidden rounded-2xl border border-border bg-card/90 shadow-sm backdrop-blur-sm">
               <iframe
                 title="Peter's Party Fixins location map"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3011.1234567890123!2d-73.54312345678901!3d41.12345678901234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNjYgQmVycmlhbiBSZCwgU3RhbWZvcmQsIENUIDA2OTA1!5e0!3m2!1sen!2sus!4v1234567890123"
+                src="https://www.google.com/maps?q=48+Union+Street,+Stamford,+CT+06905&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0, minHeight: "360px" }}
