@@ -3,13 +3,20 @@ import { useCallback, useEffect, useState } from "react";
 import { Phone, X, ChevronLeft, ChevronRight } from "lucide-react";
 
 import logoHeader from "@/assets/logo-header-transparent.png";
+import { queryOptions, useSuspenseQuery } from '@tanstack/react-query';
+import { getUploadedGallery } from '@/lib/gallery.functions';
+import { GalleryUpload } from '@/components/GalleryUpload';
+import type { GalleryPhoto } from '@/lib/gallery-content';
 
 import {
   galleryCategories,
   galleryPhotos,
 } from "@/lib/gallery-content";
 
+const uploadedGalleryOptions = queryOptions({ queryKey: ['uploaded-gallery'], queryFn: () => getUploadedGallery() });
+
 export const Route = createFileRoute("/gallery")({
+  loader: ({ context }) => context.queryClient.ensureQueryData(uploadedGalleryOptions),
   validateSearch: (search: Record<string, unknown>) => ({
     category: typeof search['category'] === "string" ? search['category'] : undefined,
   }),
@@ -35,6 +42,11 @@ export const Route = createFileRoute("/gallery")({
 });
 
 function GalleryPage() {
+  const { data: uploaded } = useSuspenseQuery(uploadedGalleryOptions);
+  const allPhotos: GalleryPhoto[] = [...galleryPhotos, ...uploaded.photos.flatMap(photo => {
+    const category = galleryCategories.find(cat => cat === photo.category);
+    return category ? [{ src: photo.image_url, alt: photo.caption || `${category} rental photo`, caption: photo.caption, category }] : [];
+  })];
   const { category } = Route.useSearch();
   const initial =
     category && (galleryCategories as string[]).includes(category)
@@ -50,8 +62,8 @@ function GalleryPage() {
 
   const photos =
     activeCategory === "All"
-      ? galleryPhotos
-      : galleryPhotos.filter((p) => p.category === activeCategory);
+      ? allPhotos
+      : allPhotos.filter((p) => p.category === activeCategory);
 
   const close = useCallback(() => setLightboxIndex(null), []);
   const step = useCallback(
@@ -121,6 +133,8 @@ function GalleryPage() {
           </p>
         </div>
 
+        <GalleryUpload />
+        {uploaded.error && <p role="alert" className="mt-4 text-center text-destructive">{uploaded.error}</p>}
         <div className="mt-10 flex flex-wrap justify-center gap-3">
           {["All", ...galleryCategories].map((cat) => (
             <button
