@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1793925495126,
+      "tag": "0000_gallery_uploads_admin",
+      "breakpoints": true
+    }
+  ]
+}
