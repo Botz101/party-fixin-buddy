@@ -8,3 +8,6 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Gallery uploads use the authenticated browser Storage API and gallery insert under admin RLS, with cleanup after failed inserts, so photos never rely on local persistence.
+- Public gallery reads use a publishable-client server function and Query loader; the root owns the auth-change subscription so sign-in state stays consistent.
