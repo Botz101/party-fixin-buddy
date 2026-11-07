@@ -156,7 +156,7 @@ export function BookingSection() {
             Check Your Event Date
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Tell us when you need delivery and pickup. We'll confirm availability
+            Tell us your event date. We'll confirm availability
             and follow up with a quote.
           </p>
         </div>
