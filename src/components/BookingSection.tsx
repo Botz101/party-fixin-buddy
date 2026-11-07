@@ -168,9 +168,7 @@ export function BookingSection() {
               Dates Already Booked
             </h3>
             {blocked.length === 0 ? (
-              <p className="mt-4 text-sm text-muted-foreground">
-                Good news — no fully booked dates on the calendar right now.
-              </p>
+              null
             ) : (
               <ul className="mt-4 space-y-3">
                 {blocked.map((b) => (
