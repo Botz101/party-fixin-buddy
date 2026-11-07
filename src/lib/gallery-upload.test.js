@@ -1,28 +1,25 @@
-/// <reference types="bun" />
 import { describe, expect, test } from 'bun:test';
-import type { SupabaseClient } from '@supabase/supabase-js';
-import type { Database } from '@/integrations/supabase/types';
 import { uploadGalleryPhoto } from './gallery-upload';
 
 function fixture(admin = true, failInsert = false) {
-  const state = { bucket: '', uploaded: '', removed: [] as string[], row: null as Record<string, unknown> | null };
+  const state = { bucket: '', uploaded: '', removed: [], row: null };
   const publicUrl = 'https://photos.example/storage/v1/object/public/gallery-images/photo.jpg';
   const client = {
     auth: { getUser: async () => ({ data: { user: { id: 'admin-user' } }, error: null }) },
     rpc: async () => ({ data: admin, error: null }),
-    storage: { from: (name: string) => {
+    storage: { from: name => {
       state.bucket = name;
       return {
-        upload: async (path: string) => { state.uploaded = path; return { error: null }; },
+        upload: async path => { state.uploaded = path; return { error: null }; },
         getPublicUrl: () => ({ data: { publicUrl } }),
-        remove: async (paths: string[]) => { state.removed = paths; return { error: null }; },
+        remove: async paths => { state.removed = paths; return { error: null }; },
       };
     } },
-    from: (table: string) => ({ insert: async (row: Record<string, unknown>) => {
+    from: table => ({ insert: async row => {
       expect(table).toBe('gallery'); state.row = row;
       return { error: failInsert ? new Error('insert failed') : null };
     } }),
-  } as unknown as SupabaseClient<Database>;
+  };
   return { state, client, publicUrl };
 }
 
