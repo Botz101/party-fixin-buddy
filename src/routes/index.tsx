@@ -396,10 +396,6 @@ function Index() {
               <h2 className="text-3xl font-bold tracking-tight text-navy sm:text-4xl">
                 Visit or Call Us
               </h2>
-              <p className="mt-4 text-lg text-foreground/80">
-                Stop by our Stamford location or give us a ring. We're happy to
-                walk you through our inventory and help you reserve what you need.
-              </p>
 
               <div className="mt-8 space-y-6">
                 <a
