@@ -34,7 +34,7 @@ export function GalleryUpload() {
     setError('');
     setBusy(true);
     try {
-      const result = await lovable.auth.signInWithOAuth(provider, { redirect_uri: `${window.location.origin}/gallery` });
+      const result = await lovable.auth.signInWithOAuth(provider, { redirect_uri: `${window.location.origin}/gallery?admin=1` });
       if (result.error) throw result.error;
       if (!result.redirected) await queryClient.invalidateQueries({ queryKey: ['gallery-account'] });
     } catch { setError('Sign-in did not finish. Please try again.'); }

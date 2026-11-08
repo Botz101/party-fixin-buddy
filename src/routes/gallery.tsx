@@ -19,6 +19,7 @@ export const Route = createFileRoute("/gallery")({
   loader: ({ context }) => context.queryClient.ensureQueryData(uploadedGalleryOptions),
   validateSearch: (search: Record<string, unknown>) => ({
     category: typeof search['category'] === "string" ? search['category'] : undefined,
+    admin: search['admin'] !== undefined ? true : undefined,
   }),
   head: () => ({
     meta: [
@@ -47,7 +48,7 @@ function GalleryPage() {
     const category = galleryCategories.find(cat => cat === photo.category);
     return category ? [{ src: photo.image_url, alt: photo.caption || `${category} rental photo`, caption: photo.caption, category }] : [];
   })];
-  const { category } = Route.useSearch();
+  const { category, admin } = Route.useSearch();
   const initial =
     category && (galleryCategories as string[]).includes(category)
       ? category
@@ -133,7 +134,7 @@ function GalleryPage() {
           </p>
         </div>
 
-        <GalleryUpload />
+        {admin && <GalleryUpload />}
         {uploaded.error && <p role="alert" className="mt-4 text-center text-destructive">{uploaded.error}</p>}
         <div className="mt-10 flex flex-wrap justify-center gap-3">
           {["All", ...galleryCategories].map((cat) => (
