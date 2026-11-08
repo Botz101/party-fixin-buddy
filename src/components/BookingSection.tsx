@@ -9,14 +9,9 @@ const requestSchema = z
     email: z.string().trim().email("Enter a valid email address").max(255),
     phone: z.string().trim().min(5, "Enter a valid phone number").max(30),
     event_address: z.string().trim().max(300).optional(),
-    delivery_at: z.string().min(1, "Choose a delivery date and time"),
-    pickup_at: z.string().min(1, "Choose a pickup date and time"),
+    delivery_at: z.string().min(1, "Choose an event date and time"),
     items: z.string().trim().min(1, "Tell us what you'd like to rent").max(2000),
     notes: z.string().trim().max(2000).optional(),
-  })
-  .refine((v) => new Date(v.pickup_at) > new Date(v.delivery_at), {
-    message: "Pickup must be after delivery",
-    path: ["pickup_at"],
   });
 
 type FormState = {
@@ -25,7 +20,6 @@ type FormState = {
   phone: string;
   event_address: string;
   delivery_at: string;
-  pickup_at: string;
   items: string;
   notes: string;
 };
@@ -36,7 +30,6 @@ const emptyForm: FormState = {
   phone: "",
   event_address: "",
   delivery_at: "",
-  pickup_at: "",
   items: "",
   notes: "",
 };
@@ -88,15 +81,14 @@ export function BookingSection() {
   );
 
   const conflict = useMemo(() => {
-    if (!form.delivery_at || !form.pickup_at) return null;
+    if (!form.delivery_at) return null;
     const start = new Date(form.delivery_at);
-    const end = new Date(form.pickup_at);
-    if (isNaN(start.getTime()) || isNaN(end.getTime()) || end < start) return null;
-    const hit = eachDate(start, end).find((d) => blockedSet.has(d));
+    if (isNaN(start.getTime())) return null;
+    const hit = eachDate(start, start).find((d) => blockedSet.has(d));
     return hit ?? null;
-  }, [form.delivery_at, form.pickup_at, blockedSet]);
+  }, [form.delivery_at, blockedSet]);
 
-  const datesChosen = Boolean(form.delivery_at && form.pickup_at) && !conflict;
+  const datesChosen = Boolean(form.delivery_at) && !conflict;
 
   const update = (key: keyof FormState, value: string) => {
     setForm((prev) => ({ ...prev, [key]: value }));
@@ -129,7 +121,7 @@ export function BookingSection() {
       phone: parsed.data.phone,
       event_address: parsed.data.event_address || null,
       delivery_at: new Date(parsed.data.delivery_at).toISOString(),
-      pickup_at: new Date(parsed.data.pickup_at).toISOString(),
+      pickup_at: new Date(new Date(parsed.data.delivery_at).getTime() + 60_000).toISOString(),
       items: parsed.data.items,
       notes: parsed.data.notes || null,
     });
@@ -217,10 +209,10 @@ export function BookingSection() {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-5" noValidate>
-                <div className="grid gap-5 sm:grid-cols-2">
+                <div className="grid gap-5">
                   <div>
                     <label htmlFor="delivery_at" className="mb-2 block text-sm font-medium text-foreground">
-                      Delivery date &amp; time
+                      Event date &amp; time
                     </label>
                     <input
                       id="delivery_at"
@@ -232,22 +224,6 @@ export function BookingSection() {
                     />
                     {errors["delivery_at"] && (
                       <p className="mt-1 text-sm text-destructive">{errors["delivery_at"]}</p>
-                    )}
-                  </div>
-                  <div>
-                    <label htmlFor="pickup_at" className="mb-2 block text-sm font-medium text-foreground">
-                      Pickup date &amp; time
-                    </label>
-                    <input
-                      id="pickup_at"
-                      type="datetime-local"
-                      min={form.delivery_at || minDateTime}
-                      value={form.pickup_at}
-                      onChange={(e) => update("pickup_at", e.target.value)}
-                      className={inputClass}
-                    />
-                    {errors["pickup_at"] && (
-                      <p className="mt-1 text-sm text-destructive">{errors["pickup_at"]}</p>
                     )}
                   </div>
                 </div>
