@@ -1,18 +1,13 @@
-# Peter's Party Perfection
+# Party Fixins
 
-Peter's Party Fixins
+Party Rentals and Supplies
 
 4.319 Google reviews
 Party equipment rental service in Stamford, Connecticut
 
-Website
+Partyfixins.com
 
-Directions
-
-+4
-
-Address: 66 Berrian Rd, Stamford, CT 06905
-
+Call Us
 Phone: (203) 359-3922
 
 Hours:
