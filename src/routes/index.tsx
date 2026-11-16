@@ -25,20 +25,20 @@ import { navLinks, services, reviews } from "@/lib/home-content";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Peter's Party Fixins | Party Equipment Rentals in Westchester County, NY" },
+      { title: "Party Fixins | Event Rentals & Party Supplies" },
       {
         name: "description",
         content:
-          "Peter's Party Fixins is a trusted party equipment rental service in Westchester County, NY. Rent tents, tables, chairs, linens, and more for weddings, birthdays, and celebrations.",
+          "Make your next event unforgettable with Party Fixins. A trusted party equipment rental service. Rent tents, tables, chairs, tableware, linens, flowers, and more for any celebration. Call Us (203) 359-3922",
       },
       {
         property: "og:title",
-        content: "Peter's Party Fixins | Party Equipment Rentals in Westchester County, NY",
+        content: "Party Fixins | Event Rentals & Party Supplies",
       },
       {
         property: "og:description",
         content:
-          "Quality party rentals for every celebration. Tents, tables, chairs, linens, and more in Westchester County, NY.",
+          "Make your next event unforgettable with Party Fixins. A trusted party equipment rental service. Rent tents, tables, chairs, tableware, linens, flowers, and more for any celebration. Call Us (203) 359-3922",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

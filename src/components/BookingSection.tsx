@@ -368,7 +368,7 @@ export function BookingSection() {
                       Sending…
                     </>
                   ) : (
-                    "Request these dates"
+                    "Request Date"
                   )}
                 </button>
               </form>
