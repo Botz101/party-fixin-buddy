@@ -11,3 +11,4 @@
 
 - Gallery uploads use the authenticated browser Storage API and gallery insert under admin RLS, with cleanup after failed inserts, so photos never rely on local persistence.
 - Public gallery reads use a publishable-client server function and Query loader; the root owns the auth-change subscription so sign-in state stays consistent.
+- Event requests submit through the browser to FormSubmit's recipient-specific AJAX endpoint instead of database inserts; only confirmed service success clears the form.

@@ -2,6 +2,8 @@ import { useEffect, useMemo, useState } from "react";
 import { CalendarCheck, CheckCircle2, Loader2, AlertCircle } from "lucide-react";
 import { z } from "zod";
 import { supabase } from "@/integrations/supabase/client";
+import { Button } from "@/components/ui/button";
+import { sendEventRequest } from "@/lib/event-request";
 
 const requestSchema = z
   .object({
@@ -97,6 +99,7 @@ export function BookingSection() {
 
   const handleSubmit = async (event: React.FormEvent) => {
     event.preventDefault();
+    if (submitting) return;
     setServerError(null);
 
     const parsed = requestSchema.safeParse(form);
@@ -115,27 +118,24 @@ export function BookingSection() {
     }
 
     setSubmitting(true);
-    const { error } = await supabase.from("rental_requests").insert({
-      customer_name: parsed.data.customer_name,
-      email: parsed.data.email,
-      phone: parsed.data.phone,
-      event_address: parsed.data.event_address || null,
-      delivery_at: new Date(parsed.data.delivery_at).toISOString(),
-      pickup_at: new Date(new Date(parsed.data.delivery_at).getTime() + 60_000).toISOString(),
-      items: parsed.data.items,
-      notes: parsed.data.notes || null,
-    });
-    setSubmitting(false);
-
-    if (error) {
+    try {
+      await sendEventRequest({
+        ...parsed.data,
+        event_address: parsed.data.event_address ?? "",
+        notes: parsed.data.notes ?? "",
+      });
+      setForm(emptyForm);
+      setErrors({});
+      setSubmitted(true);
+    } catch (error) {
       setServerError(
-        "We couldn't send your request. Please check your dates and try again, or call us at (203) 359-3922.",
+        error instanceof Error && error.message === "FORM_ACTIVATION_REQUIRED"
+          ? "Online requests are awaiting email activation. Please call us at (203) 359-3922 for now."
+          : "We couldn't send your request. Please check your dates and try again, or call us at (203) 359-3922.",
       );
-      return;
+    } finally {
+      setSubmitting(false);
     }
-
-    setForm(emptyForm);
-    setSubmitted(true);
   };
 
   const minDateTime = new Date(Date.now() + 60 * 60 * 1000).toISOString().slice(0, 16);
@@ -190,25 +190,27 @@ export function BookingSection() {
 
           <div className="rounded-2xl border border-border bg-card p-6 shadow-sm sm:p-8">
             {submitted ? (
-              <div className="flex flex-col items-center py-10 text-center">
+              <div role="status" className="flex flex-col items-center py-10 text-center">
                 <CheckCircle2 className="h-12 w-12 text-primary" />
                 <h3 className="mt-4 text-2xl font-semibold text-navy">
                   Request Received
                 </h3>
                 <p className="mt-3 max-w-md text-muted-foreground">
-                  Your dates are available. We'll confirm your rental and pricing
+                  Your request has been sent. We'll confirm availability and pricing
                   by phone or email shortly.
                 </p>
-                <button
+                <Button
                   type="button"
+                  variant="outline"
                   onClick={() => setSubmitted(false)}
                   className="mt-6 rounded-full border border-border px-5 py-2.5 text-sm font-medium text-foreground transition-colors hover:bg-muted"
                 >
                   Submit another request
-                </button>
+                </Button>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-5" noValidate>
+              <form onSubmit={handleSubmit} className="space-y-5" noValidate aria-busy={submitting}>
+                <fieldset disabled={submitting} className="space-y-5">
                 <div className="grid gap-5">
                   <div>
                     <label htmlFor="delivery_at" className="mb-2 block text-sm font-medium text-foreground">
@@ -229,7 +231,7 @@ export function BookingSection() {
                 </div>
 
                 {conflict && (
-                  <div className="flex items-start gap-2 rounded-xl border border-destructive/40 bg-destructive/10 p-3 text-sm text-destructive">
+                  <div role="alert" className="flex items-start gap-2 rounded-xl border border-destructive/40 bg-destructive/10 p-3 text-sm text-destructive">
                     <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" />
                     <span>
                       {new Date(`${conflict}T12:00:00`).toLocaleDateString(undefined, {
@@ -357,7 +359,7 @@ export function BookingSection() {
                   </div>
                 )}
 
-                <button
+                <Button
                   type="submit"
                   disabled={submitting || Boolean(conflict)}
                   className="inline-flex w-full items-center justify-center rounded-full bg-primary px-6 py-3 text-base font-medium text-primary-foreground transition-colors hover:bg-primary/90 disabled:cursor-not-allowed disabled:opacity-60"
@@ -368,9 +370,10 @@ export function BookingSection() {
                       Sending…
                     </>
                   ) : (
-                    "Request Date"
+                    "Request these dates"
                   )}
-                </button>
+                </Button>
+                </fieldset>
               </form>
             )}
           </div>
