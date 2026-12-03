@@ -135,7 +135,7 @@ function GalleryPage() {
         </div>
 
         {admin && <GalleryUpload />}
-        {uploaded.error && <p role="alert" className="mt-4 text-center text-destructive">{uploaded.error}</p>}
+        {admin && uploaded.error && <p role="alert" className="mt-4 text-center text-destructive">{uploaded.error}</p>}
         <div className="mt-10 flex flex-wrap justify-center gap-3">
           {["All", ...galleryCategories].map((cat) => (
             <button
