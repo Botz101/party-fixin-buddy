@@ -11,5 +11,5 @@
 
 - Gallery uploads use the authenticated browser Storage API and gallery insert under admin RLS, with cleanup after failed inserts, so photos never rely on local persistence.
 - Public gallery reads use a publishable-client server function and Query loader; the root owns the auth-change subscription so sign-in state stays consistent.
-- Event requests submit through the browser to FormSubmit's recipient-specific AJAX endpoint instead of database inserts; only confirmed service success clears the form.
+- Event requests use the hosted Jotform iframe; accept resize messages only from its origin and frame window so embedded content fits without trusting unrelated messages. The booked-date list remains informational; Jotform handles submissions independently.
 - Static website images are committed as physical files in src/assets and imported directly, so external deployments do not depend on Lovable's asset proxy; administrator uploads continue using Cloud storage.

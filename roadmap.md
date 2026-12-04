@@ -5,5 +5,6 @@
 - [x] Show uploaded photos with existing gallery photos
 - [x] Verify a real administrator upload and public gallery read-back after reload; remove the temporary gallery row and storage photo
 - [x] Send event requests through FormSubmit with all fields, loading, confirmation, and reset; verify success and failure behavior.
-- [ ] Enable live email delivery — business owner must click FormSubmit's activation link sent to events@partyfixins.com.
+- [x] Replace the previous event request form with the supplied Jotform; previous FormSubmit activation is no longer required.
+- [x] Verify Jotform displays and can be filled on desktop and mobile; no test inquiry submitted.
 - [x] Replace remaining static image pointers with physical repository images and verify home and gallery image loading.
