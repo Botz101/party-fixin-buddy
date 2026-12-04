@@ -6,7 +6,7 @@ const jotformUrl = "https://form.jotform.com/263368668045064";
 
 export function BookingSection() {
   const iframeRef = useRef<HTMLIFrameElement>(null);
-  const [formHeight, setFormHeight] = useState(1100);
+  const [formHeight, setFormHeight] = useState(850);
   const [blocked, setBlocked] = useState<{ blocked_date: string; reason: string | null }[]>([]);
 
   useEffect(() => {
@@ -33,7 +33,7 @@ export function BookingSection() {
       if (action !== "setHeight") return;
       const height = Number(value);
       if (Number.isFinite(height) && height > 0 && height <= 20000) {
-        setFormHeight(Math.ceil(height));
+        setFormHeight(Math.min(Math.ceil(height), 850));
       }
     };
     window.addEventListener("message", resizeForm);
@@ -95,7 +95,7 @@ export function BookingSection() {
               title="Party Fixins Event Request Form"
               src={`${jotformUrl}?isIframeEmbed=1`}
               height={formHeight}
-              className="block w-full border-0"
+              className="block w-full rounded-2xl border border-border bg-card shadow-sm"
               allow="geolocation; microphone; camera; fullscreen"
             />
             <a
