@@ -8,3 +8,4 @@
 - [x] Replace the previous event request form with the supplied Jotform; previous FormSubmit activation is no longer required.
 - [x] Verify Jotform displays and can be filled on desktop and mobile; no test inquiry submitted.
 - [x] Replace remaining static image pointers with physical repository images and verify home and gallery image loading.
+- [x] Remove vertical line from cocktail table photo and sharpen/clean up table gallery photos.
